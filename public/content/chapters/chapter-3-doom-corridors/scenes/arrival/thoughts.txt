@@ -1,0 +1,21 @@
+---
+scene: arrival-thoughts
+chapter: chapter-3-doom-corridors
+character: gerard
+portrait: worried
+layers: [surface, memory, emotion, wisdom]
+---
+
+# Pensées de Gérard : Arrivée dans DOOM
+
+## Surface
+"DOOM. Même le titre est un état d'esprit. On n'appelait pas ça la condamnation, on appelait ça DOOM, et c'était mieux."
+
+## Mémoire
+"1994. La salle informatique du lycée. Cinq machines en réseau. Les proviseurs n'avaient pas encore compris ce qu'on installait. On jouait à quatre en réseau local les mercredis après-midi. Ce n'était pas prévu dans le règlement parce que personne n'avait pensé que c'était nécessaire de l'interdire."
+
+## Émotion
+"Une peur familière. Pas la peur de souffrir, la peur de rater. De se faire surprendre dans un couloir connu. L'orgueil de vieux joueur est une chose fragile et précieuse."
+
+## Sagesse discrète
+"DOOM nous apprenait que l'espace est dangereux mais navigable. Que le bruit est une information. Que la précipitation tue plus sûrement que les démons. Des leçons applicables. Je n'en avais pas fait le lien à l'époque."

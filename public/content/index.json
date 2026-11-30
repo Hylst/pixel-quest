@@ -1,0 +1,156 @@
+{
+  "_comment": "Registre central de tout le contenu de Pixel Quest. Ce fichier est la source de vérité pour la navigation et le chargement.",
+  "version": "2.0.0",
+  "narrative": {
+    "prologue": {
+      "id": "prologue",
+      "path": "content/prologue",
+      "metadataFile": "metadata/prologue.json",
+      "sequencesFile": "metadata/sequences.json",
+      "scenes": ["bedroom", "flashback", "summon"],
+      "status": "complete",
+      "leadsTo": "chapter-1-monkey-island"
+    },
+    "chapters": [
+      {
+        "id": "chapter-1-monkey-island",
+        "number": 1,
+        "path": "content/chapters/chapter-1-monkey-island",
+        "title": "L'Île aux Singes",
+        "homage": "Monkey Island (1990), LucasArts",
+        "metadataFile": "metadata/chapter.json",
+        "sequencesFile": "metadata/sequences.json",
+        "dialoguesFile": "metadata/dialogues.json",
+        "objectsFile": "metadata/objects.json",
+        "scenes": ["intro", "exploration", "climax", "resolution"],
+        "gameType": "point-click",
+        "status": "complete",
+        "comesFrom": "prologue",
+        "leadsTo": "chapter-2-gobliiins"
+      },
+      {
+        "id": "chapter-2-gobliiins",
+        "number": 2,
+        "path": "content/chapters/chapter-2-gobliiins",
+        "title": "Les Gobelins Farceurs",
+        "homage": "Gobliiins (1991), Coktel Vision",
+        "metadataFile": "metadata/chapter.json",
+        "sequencesFile": "metadata/sequences.json",
+        "dialoguesFile": "metadata/dialogues.json",
+        "objectsFile": "metadata/objects.json",
+        "scenes": ["arrival", "exploration", "puzzle", "resolution"],
+        "gameType": "puzzle",
+        "status": "structure-complete",
+        "comesFrom": "chapter-1-monkey-island",
+        "leadsTo": "chapter-3-doom-corridors"
+      },
+      {
+        "id": "chapter-3-doom-corridors",
+        "number": 3,
+        "path": "content/chapters/chapter-3-doom-corridors",
+        "title": "Les Couloirs Infernaux",
+        "homage": "DOOM (1993), id Software",
+        "metadataFile": "metadata/chapter.json",
+        "sequencesFile": "metadata/sequences.json",
+        "dialoguesFile": "metadata/dialogues.json",
+        "objectsFile": "metadata/objects.json",
+        "scenes": ["arrival", "briefing", "combat", "resolution"],
+        "gameType": "avoid",
+        "status": "structure-complete",
+        "comesFrom": "chapter-2-gobliiins",
+        "leadsTo": "chapter-4-tron-grid"
+      },
+      {
+        "id": "chapter-4-tron-grid",
+        "number": 4,
+        "path": "content/chapters/chapter-4-tron-grid",
+        "title": "La Grille Digitale",
+        "homage": "TRON (1982), Lisberger / Disney",
+        "metadataFile": "metadata/chapter.json",
+        "sequencesFile": "metadata/sequences.json",
+        "dialoguesFile": "metadata/dialogues.json",
+        "objectsFile": "metadata/objects.json",
+        "scenes": ["materialization", "grid-orientation", "sequence-puzzle", "derez"],
+        "gameType": "switch",
+        "status": "structure-complete",
+        "comesFrom": "chapter-3-doom-corridors",
+        "leadsTo": "chapter-5-lemmings"
+      },
+      {
+        "id": "chapter-5-lemmings",
+        "number": 5,
+        "path": "content/chapters/chapter-5-lemmings",
+        "title": "La Marche des Lemmings",
+        "homage": "Lemmings (1991), DMA Design",
+        "metadataFile": "metadata/chapter.json",
+        "sequencesFile": "metadata/sequences.json",
+        "dialoguesFile": "metadata/dialogues.json",
+        "objectsFile": "metadata/objects.json",
+        "scenes": ["arrival", "assessment", "rescue", "resolution"],
+        "gameType": "path",
+        "status": "structure-complete",
+        "comesFrom": "chapter-4-tron-grid",
+        "leadsTo": "chapter-6-prince-of-persia"
+      },
+      {
+        "id": "chapter-6-prince-of-persia",
+        "number": 6,
+        "path": "content/chapters/chapter-6-prince-of-persia",
+        "title": "Le Palais des Ombres",
+        "homage": "Prince of Persia (1989), Jordan Mechner",
+        "metadataFile": "metadata/chapter.json",
+        "sequencesFile": "metadata/sequences.json",
+        "dialoguesFile": "metadata/dialogues.json",
+        "objectsFile": "metadata/objects.json",
+        "scenes": ["arrival", "palace-exploration", "final-jumps", "resolution"],
+        "gameType": "timing",
+        "status": "structure-complete",
+        "comesFrom": "chapter-5-lemmings",
+        "leadsTo": "epilogue"
+      }
+    ],
+    "epilogue": {
+      "id": "epilogue",
+      "path": "content/epilogue",
+      "metadataFile": "metadata/epilogue.json",
+      "sequencesFile": "metadata/sequences.json",
+      "scenes": ["return", "reflection", "credits"],
+      "status": "complete",
+      "comesFrom": "chapter-6-prince-of-persia"
+    }
+  },
+  "shared": {
+    "characters": {
+      "gerard": {
+        "path": "content/shared/characters/gerard",
+        "registryFile": "portraits.json",
+        "portraits": ["neutral", "curious", "nostalgic", "worried", "determined", "victorious", "exhausted", "amused"],
+        "bodySprites": ["idle", "walking", "confused", "victorious"]
+      },
+      "npcs": {
+        "registryFile": "content/shared/characters/npcs.json",
+        "list": ["parrot-philosopher", "pirate-ghost", "goblin-trio", "fallen-marine", "tron-program", "lemming-leader", "aging-prince"]
+      }
+    },
+    "ui": {
+      "path": "content/shared/ui",
+      "registryFile": "ui-assets.json"
+    },
+    "audio": {
+      "path": "content/shared/audio",
+      "tracks": {
+        "main-theme": "/content/shared/audio/main-theme.mp3",
+        "menu": "/content/shared/audio/menu-ambient.mp3",
+        "transition": "/content/shared/audio/transition.mp3",
+        "victory": "/content/shared/audio/victory-fanfare.mp3",
+        "game-over": "/content/shared/audio/game-over.mp3"
+      }
+    }
+  },
+  "styleGuide": {
+    "narrativeStyle": "Prose lyrique, influencée par Patrick Modiano et Romain Gary. Phrases longues pour la narration contemplative, courtes pour les moments de tension. Métaphores sensorielles privilégiées.",
+    "characterVoice": "Gérard parle et pense avec un mélange d'auto-dérision affectueuse, de références culturelles précises, et d'une sagesse discrète qu'il n'assume pas encore complètement.",
+    "imageStyle": "Illustration numérique à la gouache. Influences : Jordan Mechner concept art, LucasArts adventure backgrounds, Dave Gibbons character design. Palette par chapitre, toujours cohérente en interne.",
+    "toneSpectrum": "De la mélancolie douce (prologue/épilogue) à l'absurde bienveillant (chapitres 1-2) en passant par la tension maîtrisée (chapitres 3-4-6). Jamais sombre sans lumière."
+  }
+}

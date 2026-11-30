@@ -1,0 +1,14 @@
+{
+  "id": "intro",
+  "chapterId": "chapter-1-monkey-island",
+  "title": "L'Eveil sur la Plage",
+  "description": "Gerard se reveille sur une ile tropicale et commence son aventure",
+  "duration": 480,
+  "objects": [],
+  "music": "ambient",
+  "transitions": {
+    "in": "fade",
+    "out": "dissolve"
+  },
+  "nextScene": "exploration"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "prologue",
+  "type": "prologue",
+  "title": "Le Soir où Tout a Basculé",
+  "subtitle": "Avant le voyage",
+  "mood": "melancholic",
+  "duration": "medium",
+  "colorPalette": {
+    "primary": "#a855f7",
+    "secondary": "#1e1b4b",
+    "accent": "#c084fc",
+    "background": "#0a0a1a",
+    "text": "#e2e8f0"
+  },
+  "music": {
+    "ambient": "/audio/prologue-ambient.mp3",
+    "tension": "/audio/prologue-tension.mp3"
+  },
+  "scenes": ["bedroom", "flashback", "summon"],
+  "leadsTo": "chapter-1-monkey-island",
+  "characters": ["gerard-neutral", "gerard-nostalgic", "gerard-determined"],
+  "themes": ["nostalgie", "solitude", "appel du passé", "rupture du quotidien"]
+}

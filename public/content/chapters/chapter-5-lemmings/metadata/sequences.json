@@ -1,0 +1,87 @@
+[
+  {
+    "id": "arrival-cliff",
+    "type": "cinematic",
+    "duration": 7000,
+    "background": "/content/chapters/chapter-5-lemmings/assets/backgrounds/cliff-entrance.jpg",
+    "transitions": { "in": "fade", "out": "dissolve" },
+    "narrationRef": "scenes/arrival/narration.txt"
+  },
+  {
+    "id": "arrival-thoughts",
+    "type": "thought",
+    "duration": 6000,
+    "background": "/content/chapters/chapter-5-lemmings/assets/backgrounds/cliff-overview.jpg",
+    "characters": [
+      {
+        "character": "gerard",
+        "portrait": "worried",
+        "position": "left",
+        "scale": 1,
+        "offset": { "x": 0, "y": 0 }
+      }
+    ],
+    "transitions": { "in": "fade", "out": "fade" },
+    "thoughtsRef": "scenes/arrival/thoughts.txt"
+  },
+  {
+    "id": "lemming-leader-dialogue",
+    "type": "dialogue",
+    "duration": 5000,
+    "background": "/content/chapters/chapter-5-lemmings/assets/backgrounds/lemming-march.jpg",
+    "characters": [
+      {
+        "character": "lemming-leader",
+        "position": "right",
+        "scale": 0.8,
+        "offset": { "x": 0, "y": 30 }
+      },
+      {
+        "character": "gerard",
+        "portrait": "determined",
+        "position": "left",
+        "scale": 0.9,
+        "offset": { "x": 0, "y": 10 }
+      }
+    ],
+    "transitions": { "in": "slide", "out": "fade" },
+    "dialogueRef": "metadata/dialogues.json#lemming-plea"
+  },
+  {
+    "id": "choice-path",
+    "type": "choice",
+    "background": "/content/chapters/chapter-5-lemmings/assets/backgrounds/three-paths.jpg",
+    "transitions": { "in": "fade", "out": "fade" }
+  },
+  {
+    "id": "game-path",
+    "type": "game",
+    "background": "/content/chapters/chapter-5-lemmings/assets/backgrounds/three-paths.jpg",
+    "transitions": { "in": "pixelate", "out": "pixelate" }
+  },
+  {
+    "id": "rescue-celebration",
+    "type": "cinematic",
+    "duration": 6000,
+    "background": "/content/chapters/chapter-5-lemmings/assets/backgrounds/safe-exit.jpg",
+    "characters": [
+      {
+        "character": "gerard",
+        "portrait": "victorious",
+        "position": "left",
+        "scale": 1,
+        "offset": { "x": 0, "y": 0 }
+      }
+    ],
+    "transitions": { "in": "pixelate", "out": "fade" },
+    "narrationRef": "scenes/resolution/narration.txt"
+  },
+  {
+    "id": "resolution-thoughts",
+    "type": "thought",
+    "duration": 5000,
+    "background": "/content/chapters/chapter-5-lemmings/assets/backgrounds/safe-exit.jpg",
+    "transitions": { "in": "fade", "out": "fade" },
+    "thoughtsRef": "scenes/resolution/thoughts.txt"
+  }
+]

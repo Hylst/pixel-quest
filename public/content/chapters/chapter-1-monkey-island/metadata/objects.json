@@ -1,0 +1,86 @@
+[
+  {
+    "id": "obj-shell-pink",
+    "name": "Coquillage Rose",
+    "sprite": "/content/chapters/chapter-1-monkey-island/assets/objects/shell-pink.png",
+    "position": { "x": 60, "y": 80 },
+    "hitbox": { "width": 40, "height": 30 },
+    "interactions": {
+      "look": "Un joli coquillage rose. Le genre qu'on ramasse a Disneyworld pour les touristes.",
+      "use": "Il y a quelque chose dessous !",
+      "talk": "Le coquillage ne repond pas. Mais ca brille etrangement."
+    },
+    "states": {
+      "default": "/content/chapters/chapter-1-monkey-island/assets/objects/shell-pink-idle.png",
+      "hovered": "/content/chapters/chapter-1-monkey-island/assets/objects/shell-pink-hover.png",
+      "active": "/content/chapters/chapter-1-monkey-island/assets/objects/shell-pink-active.png",
+      "used": "/content/chapters/chapter-1-monkey-island/assets/objects/shell-pink-used.png"
+    },
+    "gerardComment": "Je reconnais ce truc. C'est TOUJOURS ici qu'on cache la cle dans les jeux d'aventure. Je suis peut-etre cliche, mais au moins je suis previsible.",
+    "lore": "Ce coquillage a voyage depuis les profondes regions des mers tropicales. Il renferme un secret depuis des siecles.",
+    "rarity": "rare"
+  },
+  {
+    "id": "obj-chest-wooden",
+    "name": "Vieux Coffre",
+    "sprite": "/content/chapters/chapter-1-monkey-island/assets/objects/chest-closed.png",
+    "position": { "x": 75, "y": 60 },
+    "hitbox": { "width": 60, "height": 50 },
+    "interactions": {
+      "look": "Un coffre ancien. Visiblement verrouille. Voila qui semble important.",
+      "use": "C'est verrouille. Tu aurais besoin d'une cle.",
+      "talk": "Le coffre reste silencieux et majestueux dans son mystere."
+    },
+    "states": {
+      "default": "/content/chapters/chapter-1-monkey-island/assets/objects/chest-closed-idle.png",
+      "hovered": "/content/chapters/chapter-1-monkey-island/assets/objects/chest-closed-hover.png",
+      "active": "/content/chapters/chapter-1-monkey-island/assets/objects/chest-locked-rattle.png",
+      "used": "/content/chapters/chapter-1-monkey-island/assets/objects/chest-open.png"
+    },
+    "gerardComment": "C'est toujours un coffre. Toujours verrouille. C'est reassurant d'une etrange maniere. L'univers respecte les conventions des jeux d'aventure.",
+    "lore": "Ce coffre a voyage a travers les mers depuis les jours glorieux des pirates. Il renferme quelque chose d'inestimable.",
+    "rarity": "legendary"
+  },
+  {
+    "id": "obj-parrot-squawking",
+    "name": "Perroquet Philosophe",
+    "sprite": "/content/chapters/chapter-1-monkey-island/assets/objects/parrot-idle.png",
+    "position": { "x": 25, "y": 15 },
+    "hitbox": { "width": 35, "height": 40 },
+    "interactions": {
+      "look": "Un perroquet colore. Il te regarde avec une intelligence presque inquietante.",
+      "use": "Le perroquet s'envole rapidement. Il ne semble pas apprecier les etrangers.",
+      "talk": "PIECES DE HUIT ! PIECES DE HUIT ! Le perroquet semble obsede."
+    },
+    "states": {
+      "default": "/content/chapters/chapter-1-monkey-island/assets/objects/parrot-idle.png",
+      "hovered": "/content/chapters/chapter-1-monkey-island/assets/objects/parrot-alert.png",
+      "active": "/content/chapters/chapter-1-monkey-island/assets/objects/parrot-flying.png",
+      "used": "/content/chapters/chapter-1-monkey-island/assets/objects/parrot-gone.png"
+    },
+    "gerardComment": "C'est qui, ce perroquet ? Et plus important encore, pourquoi crie-t-il des choses qu'un pirate dirait ? Peut-etre que c'est juste un oiseau qui a trop regarde la tele.",
+    "lore": "Ce perroquet a vole pendant des siecles, gardien des secrets des iles tropicales.",
+    "rarity": "uncommon"
+  },
+  {
+    "id": "obj-bottle-rum",
+    "name": "Bouteille Vide",
+    "sprite": "/content/chapters/chapter-1-monkey-island/assets/objects/bottle-empty.png",
+    "position": { "x": 45, "y": 75 },
+    "hitbox": { "width": 25, "height": 45 },
+    "interactions": {
+      "look": "Une bouteille vide. Elle sent le rhum. Quelqu'un s'est deja divertи ici.",
+      "use": "C'est juste du verre cassant. Et tu n'es pas en train de jouer a MacGyver.",
+      "talk": "La bouteille reste silencieuse, gardant ses secrets alcoolises."
+    },
+    "states": {
+      "default": "/content/chapters/chapter-1-monkey-island/assets/objects/bottle-idle.png",
+      "hovered": "/content/chapters/chapter-1-monkey-island/assets/objects/bottle-hover.png",
+      "active": "/content/chapters/chapter-1-monkey-island/assets/objects/bottle-picked.png",
+      "used": "/content/chapters/chapter-1-monkey-island/assets/objects/bottle-empty.png"
+    },
+    "gerardComment": "Du rhum. Comme dans le jeu. Sauf qu'a l'epoque, mon seul souci etait comment insulter quelqu'un correctement. Les options etaient limitees mais creatif.",
+    "lore": "Cette bouteille a contenu les reves et les cauchemars de marins egarés.",
+    "rarity": "common"
+  }
+]

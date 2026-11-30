@@ -1,0 +1,24 @@
+---
+scene: materialization
+chapter: chapter-4-tron-grid
+mood: electric
+image: /content/chapters/chapter-4-tron-grid/assets/backgrounds/grid-materialization.jpg
+---
+
+# Narration : La Matérialisation
+
+Ça ne ressemble pas à une chute. Ça ressemble à une impression, comme si quelqu'un avait placé Gérard dans une imprimante et décidé de le rendre visible ligne par ligne, pixel par pixel, du bas vers le haut.
+
+Puis la Grille.
+
+Elle est exactement comme dans le film, et pourtant plus grande, ou plus présente, ou peut-être seulement plus réelle que la version de 1982 tournée sur des ordinateurs qui avaient moins de mémoire vive que la télécommande de la télé de Gérard. Des lignes cyan sur fond noir profond, tracées avec la rigueur d'un plan d'architecte et l'élégance d'une calligraphie. Des carrefours qui s'étirent vers un horizon plat et infini.
+
+Gérard regarde ses mains.
+
+Elles sont bordées de lumière cyan. Il voit les veines de sa propre peau comme des circuits imprimés. Il est, lui aussi, un programme. Ou il ressemble à un programme. Ou c'est ce que la Grille décide pour lui.
+
+Dans le lointain, quelque chose bouge à grande vitesse sur une ligne lumineuse.
+
+Un Light Cycle.
+
+Gérard a treize ans et soixante ans en même temps, et c'est parfaitement acceptable.

@@ -1,0 +1,61 @@
+{
+  "sequences": [
+    {
+      "id": "ejection",
+      "type": "cinematic",
+      "sceneId": "return",
+      "background": "pixel-dissolve-to-real",
+      "transitions": { "in": "pixelate", "out": "dissolve" },
+      "duration": 4000,
+      "content": "epilogue/scenes/return/ejection.txt"
+    },
+    {
+      "id": "waking-up",
+      "type": "narration",
+      "sceneId": "return",
+      "background": "bedroom-dawn",
+      "characters": [{ "character": "gerard-victorious", "position": "center", "scale": 1.0 }],
+      "transitions": { "in": "fade", "out": "fade" },
+      "duration": 7000,
+      "content": "epilogue/scenes/return/narration.txt"
+    },
+    {
+      "id": "the-objects",
+      "type": "cinematic",
+      "sceneId": "return",
+      "background": "bedroom-dawn",
+      "transitions": { "in": "fade", "out": "dissolve" },
+      "duration": 4000,
+      "content": "epilogue/scenes/return/objects.txt"
+    },
+    {
+      "id": "final-thoughts",
+      "type": "thought",
+      "sceneId": "reflection",
+      "background": "window-morning-light",
+      "characters": [{ "character": "gerard-nostalgic", "position": "center", "scale": 1.0 }],
+      "transitions": { "in": "fade", "out": "fade" },
+      "duration": 6000,
+      "content": "epilogue/scenes/reflection/thoughts.txt"
+    },
+    {
+      "id": "epilogue-text",
+      "type": "narration",
+      "sceneId": "reflection",
+      "background": "window-morning-light",
+      "characters": [{ "character": "gerard-neutral", "position": "right", "scale": 0.9 }],
+      "transitions": { "in": "fade", "out": "fade" },
+      "duration": 8000,
+      "content": "epilogue/scenes/reflection/narration.txt"
+    },
+    {
+      "id": "final-card",
+      "type": "cinematic",
+      "sceneId": "credits",
+      "background": "black-with-stars",
+      "transitions": { "in": "fade", "out": "fade" },
+      "duration": 5000,
+      "content": "epilogue/scenes/credits/final-card.txt"
+    }
+  ]
+}

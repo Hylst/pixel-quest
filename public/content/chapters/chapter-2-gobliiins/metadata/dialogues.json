@@ -1,0 +1,58 @@
+[
+  {
+    "id": "goblin-greeting",
+    "trigger": "scene:goblin-encounter",
+    "participants": ["goblin-trio", "gerard"],
+    "lines": [
+      {
+        "speaker": "goblin-hooter",
+        "text": "Un humain ! Sur notre territoire ! Avec des chaussures !",
+        "portrait": "/content/shared/characters/npcs/goblin-hooter-surprised.png",
+        "tone": "surprised"
+      },
+      {
+        "speaker": "goblin-dwayne",
+        "text": "Il a l'air perdu. Ou stupide. Les deux ne s'excluent pas.",
+        "portrait": "/content/shared/characters/npcs/goblin-dwayne-skeptic.png",
+        "tone": "suspicious"
+      },
+      {
+        "speaker": "gerard",
+        "text": "Je cherche... une sortie, je crois. Vous êtes les gobelins de Gobliiins ?",
+        "portrait": "curious",
+        "tone": "uncertain"
+      },
+      {
+        "speaker": "goblin-hooter",
+        "text": "Exactement. Mais avec trois 'i'. C'est important pour le titre.",
+        "portrait": "/content/shared/characters/npcs/goblin-hooter-proud.png",
+        "tone": "pedantic"
+      },
+      {
+        "speaker": "gerard",
+        "text": "J'adorais ce jeu. Je vous ai joués pendant des heures.",
+        "portrait": "nostalgic",
+        "tone": "warm"
+      },
+      {
+        "speaker": "goblin-dwayne",
+        "text": "Ce n'est pas nous qui avions besoin d'être 'joués'.",
+        "portrait": "/content/shared/characters/npcs/goblin-dwayne-dry.png",
+        "tone": "dry"
+      }
+    ]
+  },
+  {
+    "id": "puzzle-hint",
+    "trigger": "game:attempts>=3",
+    "participants": ["goblin-hooter"],
+    "lines": [
+      {
+        "speaker": "goblin-hooter",
+        "text": "La combinaison, c'est comme la vie : ça ne marche que dans le bon ordre.",
+        "portrait": "/content/shared/characters/npcs/goblin-hooter-wise.png",
+        "tone": "cryptic"
+      }
+    ]
+  }
+]

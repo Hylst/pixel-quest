@@ -1,0 +1,21 @@
+---
+scene: resolution-thoughts
+chapter: chapter-2-gobliiins
+character: gerard
+portrait: nostalgic
+layers: [surface, memory, emotion, wisdom]
+---
+
+# Pensées de Gérard : Résolution
+
+## Surface
+"La combinaison était champignon d'abord, parchemin ensuite, chapeau en dernier. J'aurais dû m'en souvenir."
+
+## Mémoire
+"J'ai passé un été entier sur Gobliiins. Ma mère m'apportait des sandwichs que je mangeais sans quitter l'écran. Elle ne se plaignait pas. Elle savait que les moments comme celui-là ne durent pas."
+
+## Émotion
+"Je suis heureux. Pas du bonheur des grandes choses, de ce bonheur petit et solide qu'on trouve dans les objets reconnus, les sons familiers, les règles qu'on maîtrise enfin."
+
+## Sagesse discrète
+"Peut-être que ce qui manquait dans les dernières années, c'était simplement ça : des problèmes dont la solution existe. Pas les problèmes de la vie, dont la solution est souvent floue ou absente. Des puzzles. Des énigmes. Des portes qui s'ouvrent quand on trouve la bonne combinaison."

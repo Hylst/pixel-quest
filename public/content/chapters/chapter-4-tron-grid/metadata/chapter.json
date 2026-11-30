@@ -1,0 +1,29 @@
+{
+  "id": "chapter-4-tron-grid",
+  "number": 4,
+  "title": "La Grille Digitale",
+  "subtitle": "Gérard dans le Système",
+  "homage": "TRON (Steven Lisberger / Disney, 1982) + Space Quest (Sierra, 1986)",
+  "era": "1982-1986",
+  "themes": ["identité", "système", "ordre versus chaos", "présence dans le flux"],
+  "mood": "electric",
+  "colorPalette": {
+    "primary": "#00FFFF",
+    "secondary": "#001133",
+    "accent": "#FF6600",
+    "background": "#000820"
+  },
+  "music": {
+    "ambient": "/content/chapters/chapter-4-tron-grid/audio/grid-hum.mp3",
+    "tension": "/content/chapters/chapter-4-tron-grid/audio/grid-alarm.mp3",
+    "victory": "/content/chapters/chapter-4-tron-grid/audio/program-complete.mp3"
+  },
+  "reward": {
+    "emoji": "💾",
+    "name": "La Disquette du Système",
+    "lore": "Une disquette 3½ pouces portant l'étiquette manuscrite 'SAUVEGARDE'. Gérard a toujours su qu'il fallait sauvegarder souvent. Ici, c'est devenu littéral."
+  },
+  "description": "Gérard est matérialisé dans la Grille, ce réseau lumineux, géométrique, froid et magnifique que TRON avait inventé avant que le cyberespace soit un mot courant. Il doit activer les bons circuits dans le bon ordre pour se dérez et continuer sa route.",
+  "previousChapter": "chapter-3-doom-corridors",
+  "nextChapter": "chapter-5-lemmings"
+}

@@ -1,0 +1,84 @@
+{
+  "character": "gerard",
+  "fullName": "Gérard Fontaine",
+  "age": 62,
+  "description": "Comptable retraité, ancien développeur de jeux vidéo amateur, 62 ans. Grand, légèrement voûté, barbe grise de trois jours, lunettes rectangulaires à monture fine, vieilles baskets blanches usées, jean délavé et pull bordeaux. Regard intelligent et légèrement mélancolique.",
+  "styleGuide": {
+    "artDirection": "Réaliste illustré, influences Jordan Mechner et Dave Gibbons. Traits expressifs, palette restreinte, ombres franches.",
+    "colorPalette": ["#8B7355", "#4A4A4A", "#C4A882", "#2C2C2C", "#E8DCC8"],
+    "renderStyle": "illustration numérique à la gouache, 300dpi, fond transparent",
+    "consistencyNotes": "Toujours les mêmes lunettes. La barbe est toujours légère, jamais longue. Le pull bordeaux est sa signature dans les scènes intérieures."
+  },
+  "portraits": {
+    "neutral": {
+      "file": "/content/shared/characters/gerard/portrait-neutral.jpg",
+      "description": "Expression calme, légèrement pensif. Regard neutre tourné légèrement vers la gauche.",
+      "usedIn": ["menu", "dialogue-default", "chapter-transitions"],
+      "prompt": "Elderly French man 62 years old, gray stubble beard, rectangular glasses, gentle intelligent eyes, neutral calm expression, slightly pensive, looking slightly left, illustrated portrait style, warm earth tones, dark background"
+    },
+    "curious": {
+      "file": "/content/shared/characters/gerard/portrait-curious.jpg",
+      "description": "Sourcils légèrement levés, tête inclinée, yeux plissés d'intérêt.",
+      "usedIn": ["scene-exploration", "object-examination", "new-discovery"],
+      "prompt": "Elderly French man 62 years old, gray stubble beard, rectangular glasses, curious expression, eyebrows slightly raised, head tilted, eyes squinting with interest, illustrated portrait style"
+    },
+    "nostalgic": {
+      "file": "/content/shared/characters/gerard/portrait-nostalgic.jpg",
+      "description": "Sourire doux et mélancolique, regard légèrement dans le vague, yeux mi-clos.",
+      "usedIn": ["flashback-sequences", "memory-triggers", "inner-thoughts"],
+      "prompt": "Elderly French man 62 years old, gray stubble beard, rectangular glasses, soft melancholic smile, eyes slightly unfocused, nostalgic expression, warm golden tones, illustrated portrait style"
+    },
+    "worried": {
+      "file": "/content/shared/characters/gerard/portrait-worried.jpg",
+      "description": "Sourcils froncés, légère tension dans la mâchoire, regard attentif.",
+      "usedIn": ["danger-sequences", "difficult-choices", "game-over"],
+      "prompt": "Elderly French man 62 years old, gray stubble beard, rectangular glasses, worried furrowed brow, slight jaw tension, focused anxious eyes, illustrated portrait style, cooler tones"
+    },
+    "determined": {
+      "file": "/content/shared/characters/gerard/portrait-determined.jpg",
+      "description": "Regard direct et ferme, mâchoire serrée, légère inclinaison en avant.",
+      "usedIn": ["chapter-start", "choice-made", "game-begin"],
+      "prompt": "Elderly French man 62 years old, gray stubble beard, rectangular glasses, determined direct gaze, set jaw, leaning slightly forward, strong confident expression, illustrated portrait style"
+    },
+    "victorious": {
+      "file": "/content/shared/characters/gerard/portrait-victorious.jpg",
+      "description": "Grand sourire, yeux plissés par la joie, légère rougeur sur les joues.",
+      "usedIn": ["chapter-success", "mini-game-win", "epilogue"],
+      "prompt": "Elderly French man 62 years old, gray stubble beard, rectangular glasses, big genuine smile, eyes crinkled with joy, slightly flushed cheeks, triumphant expression, illustrated portrait style, warm golden light"
+    },
+    "exhausted": {
+      "file": "/content/shared/characters/gerard/portrait-exhausted.jpg",
+      "description": "Yeux mi-clos, traits tirés, mais sourire résigné.",
+      "usedIn": ["after-difficult-game", "mid-chapter-lull", "fail-screens"],
+      "prompt": "Elderly French man 62 years old, gray stubble beard, rectangular glasses, half-closed tired eyes, drawn features, resigned slight smile, exhausted but okay expression, illustrated portrait style, muted tones"
+    },
+    "amused": {
+      "file": "/content/shared/characters/gerard/portrait-amused.jpg",
+      "description": "Coin de la bouche relevé, regard malicieux, légère inclinaison de tête.",
+      "usedIn": ["absurd-moments", "goblin-chapter", "easter-eggs"],
+      "prompt": "Elderly French man 62 years old, gray stubble beard, rectangular glasses, wry amused smile, mischievous glint in eyes, head slightly tilted, knowing expression, illustrated portrait style"
+    }
+  },
+  "fullBodySprites": {
+    "idle": {
+      "file": "/content/shared/characters/gerard/body-idle.jpg",
+      "description": "Gérard debout, mains dans les poches, posture légèrement voûtée.",
+      "prompt": "Full body illustration elderly French man 62, gray stubble, glasses, burgundy sweater, worn white sneakers, standing idle hands in pockets, slight stoop, warm illustrated style, transparent background"
+    },
+    "walking": {
+      "file": "/content/shared/characters/gerard/body-walking.jpg",
+      "description": "En marche, bras légèrement balancés, regard vers l'horizon.",
+      "prompt": "Full body illustration elderly French man 62, walking pose, mid-stride, arms slightly swinging, looking forward with curiosity, illustrated style, transparent background"
+    },
+    "confused": {
+      "file": "/content/shared/characters/gerard/body-confused.jpg",
+      "description": "Main levée au front, regard perdu, tête penchée.",
+      "prompt": "Full body illustration elderly French man 62, hand raised to forehead confused pose, tilted head, looking around lost, illustrated style, transparent background"
+    },
+    "victorious": {
+      "file": "/content/shared/characters/gerard/body-victorious.jpg",
+      "description": "Bras levé, poing serré, grand sourire, genoux légèrement fléchis.",
+      "prompt": "Full body illustration elderly French man 62, arm raised fist pumped, big smile, slight victory crouch, triumphant pose, illustrated style, transparent background"
+    }
+  }
+}

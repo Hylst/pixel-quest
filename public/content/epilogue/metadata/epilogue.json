@@ -1,0 +1,24 @@
+{
+  "id": "epilogue",
+  "type": "epilogue",
+  "title": "Le Matin Après les Mondes",
+  "subtitle": "Le retour",
+  "mood": "melancholic",
+  "colorPalette": {
+    "primary": "#f59e0b",
+    "secondary": "#1c1917",
+    "accent": "#fcd34d",
+    "background": "#0a0a0a",
+    "text": "#fef3c7"
+  },
+  "music": {
+    "ambient": "/audio/epilogue-ambient.mp3",
+    "victory": "/audio/epilogue-victory.mp3",
+    "credits": "/audio/epilogue-credits.mp3"
+  },
+  "scenes": ["return", "reflection", "credits"],
+  "comesFrom": "chapter-6-prince-of-persia",
+  "characters": ["gerard-victorious", "gerard-nostalgic", "gerard-neutral"],
+  "themes": ["retour", "transformation", "nostalgie apaisée", "acceptation", "renaissance"],
+  "unlockables": ["mode-theatre", "gallery", "directors-commentary"]
+}

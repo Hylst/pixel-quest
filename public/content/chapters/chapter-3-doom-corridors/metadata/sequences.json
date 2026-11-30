@@ -1,0 +1,87 @@
+[
+  {
+    "id": "arrival-corridor",
+    "type": "cinematic",
+    "duration": 6000,
+    "background": "/content/chapters/chapter-3-doom-corridors/assets/backgrounds/e1m1-entrance.jpg",
+    "transitions": { "in": "pixelate", "out": "fade" },
+    "narrationRef": "scenes/arrival/narration.txt"
+  },
+  {
+    "id": "arrival-thoughts",
+    "type": "thought",
+    "duration": 5000,
+    "background": "/content/chapters/chapter-3-doom-corridors/assets/backgrounds/e1m1-entrance.jpg",
+    "characters": [
+      {
+        "character": "gerard",
+        "portrait": "worried",
+        "position": "left",
+        "scale": 1,
+        "offset": { "x": 0, "y": 0 }
+      }
+    ],
+    "transitions": { "in": "fade", "out": "fade" },
+    "thoughtsRef": "scenes/arrival/thoughts.txt"
+  },
+  {
+    "id": "briefing-marine",
+    "type": "dialogue",
+    "duration": 6000,
+    "background": "/content/chapters/chapter-3-doom-corridors/assets/backgrounds/e1m1-briefing-room.jpg",
+    "characters": [
+      {
+        "character": "fallen-marine",
+        "position": "right",
+        "scale": 1,
+        "offset": { "x": 0, "y": 0 }
+      },
+      {
+        "character": "gerard",
+        "portrait": "curious",
+        "position": "left",
+        "scale": 0.9,
+        "offset": { "x": 0, "y": 10 }
+      }
+    ],
+    "transitions": { "in": "fade", "out": "fade" },
+    "dialogueRef": "metadata/dialogues.json#marine-briefing"
+  },
+  {
+    "id": "choice-run",
+    "type": "choice",
+    "background": "/content/chapters/chapter-3-doom-corridors/assets/backgrounds/e1m1-corridor.jpg",
+    "transitions": { "in": "fade", "out": "fade" }
+  },
+  {
+    "id": "game-survival",
+    "type": "game",
+    "background": "/content/chapters/chapter-3-doom-corridors/assets/backgrounds/e1m1-corridor.jpg",
+    "transitions": { "in": "pixelate", "out": "pixelate" }
+  },
+  {
+    "id": "resolution-exit",
+    "type": "cinematic",
+    "duration": 5000,
+    "background": "/content/chapters/chapter-3-doom-corridors/assets/backgrounds/e1m1-exit.jpg",
+    "characters": [
+      {
+        "character": "gerard",
+        "portrait": "exhausted",
+        "position": "center",
+        "scale": 1.1,
+        "offset": { "x": 0, "y": -20 }
+      }
+    ],
+    "transitions": { "in": "pixelate", "out": "fade" },
+    "narrationRef": "scenes/resolution/narration.txt"
+  },
+  {
+    "id": "resolution-thoughts",
+    "type": "thought",
+    "duration": 5000,
+    "background": "/content/chapters/chapter-3-doom-corridors/assets/backgrounds/e1m1-exit.jpg",
+    "transitions": { "in": "fade", "out": "fade" },
+    "thoughtsRef": "scenes/resolution/thoughts.txt"
+  }
+]

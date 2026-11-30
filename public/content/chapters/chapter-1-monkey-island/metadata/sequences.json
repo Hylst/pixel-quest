@@ -1,0 +1,102 @@
+[
+  {
+    "id": "intro-awakening",
+    "type": "cinematic",
+    "duration": 8000,
+    "background": "/content/chapters/chapter-1-monkey-island/assets/backgrounds/beach-sunrise.jpg",
+    "transitions": {
+      "in": "fade",
+      "out": "dissolve"
+    }
+  },
+  {
+    "id": "intro-narration",
+    "type": "narration",
+    "duration": 6000,
+    "background": "/content/chapters/chapter-1-monkey-island/assets/backgrounds/beach-sunset.jpg",
+    "transitions": {
+      "in": "fade",
+      "out": "fade"
+    }
+  },
+  {
+    "id": "intro-thoughts",
+    "type": "thought",
+    "duration": 5000,
+    "characters": [
+      {
+        "character": "gerard",
+        "position": "center",
+        "scale": 1,
+        "offset": { "x": 0, "y": 0 }
+      }
+    ],
+    "transitions": {
+      "in": "fade",
+      "out": "fade"
+    }
+  },
+  {
+    "id": "intro-choice",
+    "type": "choice",
+    "background": "/content/chapters/chapter-1-monkey-island/assets/backgrounds/beach-sunset.jpg",
+    "transitions": {
+      "in": "fade",
+      "out": "fade"
+    }
+  },
+  {
+    "id": "exploration-start",
+    "type": "narration",
+    "duration": 4000,
+    "background": "/content/chapters/chapter-1-monkey-island/assets/backgrounds/beach-afternoon.jpg",
+    "transitions": {
+      "in": "slide",
+      "out": "fade"
+    }
+  },
+  {
+    "id": "game-search",
+    "type": "game",
+    "background": "/content/chapters/chapter-1-monkey-island/assets/backgrounds/beach-afternoon.jpg",
+    "transitions": {
+      "in": "pixelate",
+      "out": "pixelate"
+    }
+  },
+  {
+    "id": "discovery-climax",
+    "type": "cinematic",
+    "duration": 4000,
+    "background": "/content/chapters/chapter-1-monkey-island/assets/backgrounds/beach-golden-light.jpg",
+    "characters": [
+      {
+        "character": "gerard",
+        "position": "center",
+        "scale": 1.2,
+        "offset": { "x": 0, "y": -50 }
+      }
+    ],
+    "transitions": {
+      "in": "pixelate",
+      "out": "fade"
+    }
+  },
+  {
+    "id": "resolution-thoughts",
+    "type": "thought",
+    "duration": 5000,
+    "characters": [
+      {
+        "character": "gerard",
+        "position": "center",
+        "scale": 1,
+        "offset": { "x": 0, "y": 0 }
+      }
+    ],
+    "transitions": {
+      "in": "fade",
+      "out": "fade"
+    }
+  }
+]

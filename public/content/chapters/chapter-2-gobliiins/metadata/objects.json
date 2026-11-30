@@ -1,0 +1,86 @@
+[
+  {
+    "id": "magic-mushroom",
+    "name": "Champignon Enchanté",
+    "emoji": "🍄",
+    "sprite": "/content/chapters/chapter-2-gobliiins/assets/objects/magic-mushroom.png",
+    "description": "Un champignon d'un violet suspect, qui pulse doucement comme s'il respirait. Dans Gobliiins, tout ce qui brille peut servir, ou exploser.",
+    "gerardComment": "Ce champignon me regarde. Je le jure. Et il a l'air déçu.",
+    "interactions": {
+      "look": "Un champignon violet luisant d'une aura magique. Les taches argentées forment presque un visage.",
+      "use": "Vous le ramassez. Il émet un son satisfaisant, comme un bouchon de liège.",
+      "combine": ["ancient-scroll", "goblin-hat"]
+    },
+    "states": {
+      "idle": "/content/chapters/chapter-2-gobliiins/assets/objects/mushroom-idle.png",
+      "picked": "/content/chapters/chapter-2-gobliiins/assets/objects/mushroom-glow.png"
+    },
+    "isKey": false,
+    "inInventory": false,
+    "lore": "Les gobelins l'utilisent comme monnaie d'échange, en guise de médicament, et parfois de chapeau. Polyvalent.",
+    "position": { "x": 15, "y": 60 }
+  },
+  {
+    "id": "ancient-scroll",
+    "name": "Parchemin du Sorcier",
+    "emoji": "📜",
+    "sprite": "/content/chapters/chapter-2-gobliiins/assets/objects/ancient-scroll.png",
+    "description": "Un rouleau de parchemin jauni aux bords calcinés. L'encre est étrangement fraîche, comme si quelqu'un venait juste d'y écrire la solution.",
+    "gerardComment": "J'ai l'impression que ce parchemin me dit quelque chose. Probablement parce qu'il est écrit dessus.",
+    "interactions": {
+      "look": "Des hiéroglyphes gobelins. Ou des gribouillis. L'ambiguïté est totale.",
+      "use": "Vous le déroulez. Une odeur de vieux livre vous envahit. Nostalgie instantanée.",
+      "combine": ["magic-mushroom"]
+    },
+    "states": {
+      "idle": "/content/chapters/chapter-2-gobliiins/assets/objects/scroll-closed.png",
+      "open": "/content/chapters/chapter-2-gobliiins/assets/objects/scroll-open.png"
+    },
+    "isKey": false,
+    "inInventory": false,
+    "lore": "Le sorcier Niak l'a perdu pendant une partie de cartes. Il préfère ne pas en parler.",
+    "position": { "x": 45, "y": 55 }
+  },
+  {
+    "id": "goblin-hat",
+    "name": "Chapeau Gobelin",
+    "emoji": "🎩",
+    "sprite": "/content/chapters/chapter-2-gobliiins/assets/objects/goblin-hat.png",
+    "description": "Un chapeau pointu vert avec une clochette au sommet. Il semble trop grand pour un gobelin, ce qui signifie qu'il est probablement exactement à la taille de Gérard.",
+    "gerardComment": "Porter ce chapeau me ferait ressembler à quoi exactement ? Un sorcier incompétent ? Je l'essaie.",
+    "interactions": {
+      "look": "Feutre vert, bords effilochés, clochette argentée rouillée. Tout à fait dans le style gobelin.",
+      "use": "Vous le mettez. Les gobelins autour de vous semblent... respectueux ? Non, ils rigolent.",
+      "combine": ["magic-mushroom", "ancient-scroll"]
+    },
+    "states": {
+      "idle": "/content/chapters/chapter-2-gobliiins/assets/objects/hat-idle.png",
+      "worn": "/content/chapters/chapter-2-gobliiins/assets/objects/hat-worn.png"
+    },
+    "isKey": false,
+    "inInventory": false,
+    "lore": "Appartient au chef gobelin Hooter. Il prétend qu'il ne s'en soucie pas. Il ment.",
+    "position": { "x": 70, "y": 45 }
+  },
+  {
+    "id": "sorcerer-key",
+    "name": "Clé du Sorcier",
+    "emoji": "🗝️",
+    "sprite": "/content/chapters/chapter-2-gobliiins/assets/objects/sorcerer-key.png",
+    "description": "Une clé torsadée en métal noir, ornée d'une tête de gobelin sculptée. Elle ouvre la porte du château de Niak, si tant est qu'on ait résolu l'énigme des objets.",
+    "gerardComment": "Enfin. C'est toujours une clé au bout du compte. La métaphore est transparente et je l'aime.",
+    "interactions": {
+      "look": "Forgée dans un métal inconnu, froide au toucher malgré la chaleur ambiante.",
+      "use": "La clé s'anime légèrement dans votre main. Elle veut vous montrer où aller.",
+      "combine": []
+    },
+    "states": {
+      "idle": "/content/chapters/chapter-2-gobliiins/assets/objects/key-idle.png",
+      "glowing": "/content/chapters/chapter-2-gobliiins/assets/objects/key-glow.png"
+    },
+    "isKey": true,
+    "inInventory": false,
+    "lore": "Cachée dans la combinaison magique champignon + parchemin + chapeau. Logique gobeline.",
+    "position": { "x": 82, "y": 70 }
+  }
+]

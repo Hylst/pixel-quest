@@ -1,0 +1,65 @@
+[
+  {
+    "id": "shotgun-shell",
+    "name": "Cartouche Abandonnée",
+    "emoji": "🔴",
+    "sprite": "/content/chapters/chapter-3-doom-corridors/assets/objects/shotgun-shell.png",
+    "description": "Une cartouche rouge vif qui brille dans l'obscurité des couloirs. Dans DOOM, ramasser des munitions était un réflexe conditionné. Ce réflexe n'a pas disparu.",
+    "gerardComment": "Mes doigts ont cliqué WASD avant que mon cerveau ne soit impliqué dans la décision.",
+    "interactions": {
+      "look": "Rouge sang, marquée d'un 12 gravé. Elle appartient à cette époque où les jeux ne jouaient pas à être réalistes.",
+      "use": "Vous la ramassez. +10 cartouches. Le chiffre apparaît et disparaît. Satisfaisant.",
+      "combine": ["shotgun"]
+    },
+    "states": {
+      "idle": "/content/chapters/chapter-3-doom-corridors/assets/objects/shell-floor.png",
+      "picked": null
+    },
+    "isKey": false,
+    "inInventory": false,
+    "lore": "Laissée par le marine précédent. Il est fortement déconseillé de demander où il est maintenant.",
+    "position": { "x": 20, "y": 75 }
+  },
+  {
+    "id": "shotgun",
+    "name": "Super Fusil à Pompe",
+    "emoji": "🔫",
+    "sprite": "/content/chapters/chapter-3-doom-corridors/assets/objects/shotgun.png",
+    "description": "L'arme iconique de Doomguy. Dans la mémoire de Gérard, il y a l'avant-Super Shotgun et l'après. C'est aussi fondamental que ça.",
+    "gerardComment": "DOOM II. 1994. Le double-canon. J'ai failli pleurer quand je l'ai trouvé pour la première fois. Je pourrais pleurer là encore.",
+    "interactions": {
+      "look": "Double canon, crosse en bois, mécanisme d'une précision mécanique brutale. Un chef-d'œuvre fonctionnel.",
+      "use": "BLAM. BLAM. Deux coups. Le recul traverse le clavier. Nostalgie pure.",
+      "combine": ["shotgun-shell"]
+    },
+    "states": {
+      "idle": "/content/chapters/chapter-3-doom-corridors/assets/objects/shotgun-floor.png",
+      "held": "/content/chapters/chapter-3-doom-corridors/assets/objects/shotgun-held.png"
+    },
+    "isKey": true,
+    "inInventory": false,
+    "lore": "La récompense du Chapitre 3. Symboliquement, c'est la capacité de Gérard à faire face au chaos sans se laisser paralyser.",
+    "position": { "x": 60, "y": 65 }
+  },
+  {
+    "id": "health-pack",
+    "name": "Trousse de Soins",
+    "emoji": "💊",
+    "sprite": "/content/chapters/chapter-3-doom-corridors/assets/objects/health-pack.png",
+    "description": "La croix bleue universelle des jeux d'action des années 90. Avant les cinématiques de soin. Avant les régénérations automatiques. On ramassait ou on mourait.",
+    "gerardComment": "Je me souviens de l'époque où il fallait trouver les health packs. Les jeux d'aujourd'hui me soignent sans me demander. Je ne sais plus si j'apprécie.",
+    "interactions": {
+      "look": "Blanche avec une croix bleue. Simple, direct, efficace. Une esthétique que les années 90 maîtrisaient.",
+      "use": "+25 HP. La barre remonte. Gérard respire.",
+      "combine": []
+    },
+    "states": {
+      "idle": "/content/chapters/chapter-3-doom-corridors/assets/objects/health-idle.png",
+      "used": null
+    },
+    "isKey": false,
+    "inInventory": false,
+    "lore": "Scattered around E1M1 comme des cailloux du Petit Poucet. Id Software était généreux avec la mort.",
+    "position": { "x": 40, "y": 80 }
+  }
+]

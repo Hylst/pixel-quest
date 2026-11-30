@@ -1,0 +1,21 @@
+---
+scene: materialization-thoughts
+chapter: chapter-4-tron-grid
+character: gerard
+portrait: curious
+layers: [surface, memory, emotion, wisdom]
+---
+
+# Pensées de Gérard : La Grille
+
+## Surface
+"Je suis dans TRON. Je suis littéralement dans TRON. Je suis fait de lumière cyan et de noir."
+
+## Mémoire
+"J'avais vu le film en 1982, à la salle Gaumont de la ville, avec mon père qui n'y comprenait rien et faisait semblant de trouver ça passionnant pour me faire plaisir. Je l'ai su plus tard seulement, qu'il faisait semblant. C'est le genre de chose qu'on apprend trop tard."
+
+## Émotion
+"Il y a quelque chose de propre dans cet endroit. Tout est ligne, angle, lumière définie. Pas de zones grises. Pas d'ambiguïté. Les circuits sont soit ouverts soit fermés. J'aurais voulu vivre plus souvent dans un endroit comme ça."
+
+## Sagesse discrète
+"TRON avait compris avant tout le monde que l'identité numérique serait un vrai problème. Flynn qui demandait 'Qu'est-ce qui te prouve que tu es réel ?' en 1982. Nous avons mis quarante ans à poser la même question et à ne pas savoir y répondre non plus."

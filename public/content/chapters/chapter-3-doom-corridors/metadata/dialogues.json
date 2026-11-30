@@ -1,0 +1,52 @@
+[
+  {
+    "id": "marine-briefing",
+    "trigger": "scene:briefing-marine",
+    "participants": ["fallen-marine", "gerard"],
+    "lines": [
+      {
+        "speaker": "fallen-marine",
+        "text": "Bienvenue en enfer, civil. Tu as trois minutes avant que les Imps arrivent.",
+        "portrait": "/content/shared/characters/npcs/marine-stern.png",
+        "tone": "urgent"
+      },
+      {
+        "speaker": "gerard",
+        "text": "Je connais ce niveau. E1M1. J'ai la carte dans la tête.",
+        "portrait": "determined",
+        "tone": "confident"
+      },
+      {
+        "speaker": "fallen-marine",
+        "text": "La carte dans la tête ne pare pas les Fireballs.",
+        "portrait": "/content/shared/characters/npcs/marine-skeptic.png",
+        "tone": "dry"
+      },
+      {
+        "speaker": "gerard",
+        "text": "Non, mais trente ans d'expérience musculaire, si.",
+        "portrait": "amused",
+        "tone": "wry"
+      },
+      {
+        "speaker": "fallen-marine",
+        "text": "... Je récupère mon fusil à pompe après.",
+        "portrait": "/content/shared/characters/npcs/marine-resigned.png",
+        "tone": "resigned"
+      }
+    ]
+  },
+  {
+    "id": "survival-taunt",
+    "trigger": "game:health<=50",
+    "participants": ["fallen-marine"],
+    "lines": [
+      {
+        "speaker": "fallen-marine",
+        "text": "Tu tiens encore debout. Respectable.",
+        "portrait": "/content/shared/characters/npcs/marine-impressed.png",
+        "tone": "impressed"
+      }
+    ]
+  }
+]

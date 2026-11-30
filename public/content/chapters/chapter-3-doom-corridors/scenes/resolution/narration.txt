@@ -1,0 +1,20 @@
+---
+scene: resolution
+chapter: chapter-3-doom-corridors
+mood: exhausted-victorious
+image: /content/chapters/chapter-3-doom-corridors/assets/backgrounds/e1m1-exit.jpg
+---
+
+# Narration : La Sortie
+
+La porte de sortie de l'E1M1 est exactement là où elle a toujours été, au fond du couloir de droite, après la salle aux piliers, avant la cache secrète que tout le monde trouvait mais que personne n'avouait chercher.
+
+Gérard l'atteint essoufflé, ses lunettes de travers, une sensation bizarre dans les genoux qui ressemble à de la fierté physique.
+
+Derrière lui, l'E1M1 est silencieux. Les démons sont vaincus ou ont renoncé, ce qui, dans la mémoire de Gérard, revient au même. L'important est la porte. L'important est ce moment précis où le texte apparaissait en bas de l'écran :
+
+*LEVEL FINISHED.*
+
+Le Super Shotgun est posé contre le mur de la sortie, comme une récompense qu'on aurait laissée là intentionnellement. Gérard le prend avec les deux mains. Il est lourd de la bonne façon. Il est froid comme une idée de métal dans un monde qui n'est pas tout à fait réel.
+
+Mais la satisfaction, elle, est absolument vraie.

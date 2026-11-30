@@ -1,0 +1,87 @@
+[
+  {
+    "id": "palace-arrival",
+    "type": "cinematic",
+    "duration": 9000,
+    "background": "/content/chapters/chapter-6-prince-of-persia/assets/backgrounds/palace-gates.jpg",
+    "transitions": { "in": "fade", "out": "dissolve" },
+    "narrationRef": "scenes/arrival/narration.txt"
+  },
+  {
+    "id": "arrival-thoughts",
+    "type": "thought",
+    "duration": 7000,
+    "background": "/content/chapters/chapter-6-prince-of-persia/assets/backgrounds/palace-corridor.jpg",
+    "characters": [
+      {
+        "character": "gerard",
+        "portrait": "nostalgic",
+        "position": "center",
+        "scale": 1,
+        "offset": { "x": 0, "y": 0 }
+      }
+    ],
+    "transitions": { "in": "fade", "out": "fade" },
+    "thoughtsRef": "scenes/arrival/thoughts.txt"
+  },
+  {
+    "id": "aging-prince-encounter",
+    "type": "dialogue",
+    "duration": 7000,
+    "background": "/content/chapters/chapter-6-prince-of-persia/assets/backgrounds/palace-terrace.jpg",
+    "characters": [
+      {
+        "character": "aging-prince",
+        "position": "right",
+        "scale": 1,
+        "offset": { "x": 0, "y": 0 }
+      },
+      {
+        "character": "gerard",
+        "portrait": "curious",
+        "position": "left",
+        "scale": 0.95,
+        "offset": { "x": 0, "y": 5 }
+      }
+    ],
+    "transitions": { "in": "fade", "out": "fade" },
+    "dialogueRef": "metadata/dialogues.json#prince-wisdom"
+  },
+  {
+    "id": "choice-jump",
+    "type": "choice",
+    "background": "/content/chapters/chapter-6-prince-of-persia/assets/backgrounds/palace-precipice.jpg",
+    "transitions": { "in": "fade", "out": "fade" }
+  },
+  {
+    "id": "game-timing",
+    "type": "game",
+    "background": "/content/chapters/chapter-6-prince-of-persia/assets/backgrounds/palace-precipice.jpg",
+    "transitions": { "in": "pixelate", "out": "pixelate" }
+  },
+  {
+    "id": "final-jump-climax",
+    "type": "cinematic",
+    "duration": 6000,
+    "background": "/content/chapters/chapter-6-prince-of-persia/assets/backgrounds/palace-tower.jpg",
+    "characters": [
+      {
+        "character": "gerard",
+        "portrait": "determined",
+        "position": "center",
+        "scale": 1.2,
+        "offset": { "x": 0, "y": -60 }
+      }
+    ],
+    "transitions": { "in": "pixelate", "out": "fade" },
+    "narrationRef": "scenes/resolution/narration.txt"
+  },
+  {
+    "id": "resolution-thoughts",
+    "type": "thought",
+    "duration": 8000,
+    "background": "/content/chapters/chapter-6-prince-of-persia/assets/backgrounds/palace-sunset.jpg",
+    "transitions": { "in": "fade", "out": "dissolve" },
+    "thoughtsRef": "scenes/resolution/thoughts.txt"
+  }
+]

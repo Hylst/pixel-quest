@@ -1,0 +1,21 @@
+---
+scene: resolution-thoughts
+chapter: chapter-4-tron-grid
+character: gerard
+portrait: nostalgic
+layers: [surface, memory, emotion, wisdom]
+---
+
+# Pensées de Gérard : Sortie de la Grille
+
+## Surface
+"La séquence était 3-1-4-2. Je l'ai trouvée en observant les résonances entre les circuits. C'est ça qui était beau dans ce jeu."
+
+## Mémoire
+"Mon père ne comprenait pas TRON mais il aimait que je l'aie aimé. Il y avait quelque chose dans son regard quand je lui racontais l'histoire, une fierté par procuration, ou une curiosité pour un monde qu'il ne pénétrerait jamais mais dont il était content que son fils soit citoyen."
+
+## Émotion
+"La Grille est derrière moi. Je la sens encore, la géométrie, la lumière propre, la certitude que tout a une place. Je vais regretter ça dans le prochain monde."
+
+## Sagesse discrète
+"'La foi, c'est une boucle.' Je ne suis pas sûr de savoir ce que ça veut dire. Mais je pense que les meilleures phrases sont celles dont on découvre le sens progressivement, sur dix ans, dans des contextes qu'on n'attendait pas."

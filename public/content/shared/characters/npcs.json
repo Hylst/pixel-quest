@@ -1,0 +1,71 @@
+{
+  "npcs": [
+    {
+      "id": "parrot-philosopher",
+      "name": "Perroquet Philosophe",
+      "chapter": "chapter-1-monkey-island",
+      "role": "guide-comique",
+      "description": "Un perroquet vert au plumage parfait et au regard d'une intelligence perturbante. Il parle en aphorismes et citations de philosophes grecs, mais exclusivement dans le contexte de la plage et du rhum.",
+      "personality": "Sage et absurde. Répond à chaque question par une question meilleure. Se prend très au sérieux.",
+      "file": "/content/shared/characters/npcs/parrot-philosopher.jpg",
+      "prompt": "Vibrant green parrot perched on a palm tree branch, intelligent knowing eyes, slightly pompous expression, rendered in LucasArts 90s adventure game illustration style, warm tropical lighting",
+      "dialogueStyle": "aphoristique",
+      "catchphrase": "La sagesse est un coffre dont la clé est toujours sous un coquillage."
+    },
+    {
+      "id": "pirate-ghost",
+      "name": "Fantôme du Vieux Pirate",
+      "chapter": "chapter-1-monkey-island",
+      "role": "guide-cryptique",
+      "description": "Translucide, à moitié visible, sentant le rhum et les siècles. Il offre des conseils qui semblent inutiles mais s'avèrent toujours décisifs.",
+      "personality": "Cryptique, légèrement condescendant, mais fondamentalement bienveillant.",
+      "file": "/content/shared/characters/npcs/pirate-ghost.jpg",
+      "prompt": "Translucent ghost of an old pirate, tricorn hat, ethereal blue-green glow, knowing smirk, moonlit beach setting, LucasArts adventure game style illustration"
+    },
+    {
+      "id": "goblin-trio",
+      "name": "Les Trois Gobelins",
+      "chapter": "chapter-2-gobliiins",
+      "role": "protagonistes-secondaires",
+      "description": "Trois gobelins aux physionomies impossibles : l'un à trois yeux, l'autre sans nez, le troisième avec trop de dents. Chacun possède une compétence unique et une personnalité distincte.",
+      "file": "/content/shared/characters/npcs/goblin-trio.jpg",
+      "prompt": "Three bizarre cartoon goblins, one with three eyes, one noseless, one with too many teeth, grotesque but charming expressions, Coktel Vision Gobliiins style, colorful fantasy setting"
+    },
+    {
+      "id": "fallen-marine",
+      "name": "L'Âme du Marine Tombé",
+      "chapter": "chapter-3-doom-corridors",
+      "role": "apparition-emotionnelle",
+      "description": "Un marine en armure pixelisée, fantôme souriant. Il laisse ses armes et ses conseils, mais surtout sa philosophie de la survie.",
+      "file": "/content/shared/characters/npcs/fallen-marine.jpg",
+      "prompt": "Ghost of a space marine in pixelated armor, ethereal glow, DOOM 1993 aesthetic, smile despite everything, warmly lit, illustration style"
+    },
+    {
+      "id": "tron-program",
+      "name": "Programme ARIA",
+      "chapter": "chapter-4-tron-grid",
+      "role": "guide-numerique",
+      "description": "Un programme sous forme humanoïde androgynes, entièrement fait de lignes de lumière cyan et blanche. Il parle de façon parfaitement logique mais rate complètement les nuances humaines.",
+      "file": "/content/shared/characters/npcs/tron-program.jpg",
+      "prompt": "Androgynous digital humanoid figure made of cyan light lines, TRON aesthetic, glowing circuits, precise expression lacking emotion, dark digital grid background, illustration style"
+    },
+    {
+      "id": "lemming-leader",
+      "name": "Le Lemming Rebelle",
+      "chapter": "chapter-5-lemmings",
+      "role": "personnage-attachant",
+      "description": "Le seul lemming qui s'arrête, regarde autour de lui, et semble comprendre ce qui se passe. Il porte un minuscule chapeau rouge. Il est celui qu'on ne doit surtout pas perdre.",
+      "file": "/content/shared/characters/npcs/lemming-leader.jpg",
+      "prompt": "Tiny cute lemming character with a small red hat, standing still while others walk past, intelligent aware expression, Lemmings 1991 game style illustration, cute pixel art influenced"
+    },
+    {
+      "id": "aging-prince",
+      "name": "Le Prince Vieillissant",
+      "chapter": "chapter-6-prince-of-persia",
+      "role": "miroir-narratif",
+      "description": "Un prince en armure ancienne dont les cheveux sont devenus gris. Il ressemble étrangement à Gérard, avec un turban et une épée. Il connaît tous les pièges du palais et les a traversés mille fois.",
+      "file": "/content/shared/characters/npcs/aging-prince.jpg",
+      "prompt": "Aging prince in ancient Persian armor, gray hair under turban, wise tired eyes, similar bearing to an elderly man, Prince of Persia 1989 illustration style, warm amber palace lighting"
+    }
+  ]
+}

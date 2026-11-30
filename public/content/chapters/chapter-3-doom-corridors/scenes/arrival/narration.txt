@@ -1,0 +1,20 @@
+---
+scene: arrival
+chapter: chapter-3-doom-corridors
+mood: intense
+image: /content/chapters/chapter-3-doom-corridors/assets/backgrounds/e1m1-entrance.jpg
+---
+
+# Narration : L'Entrée de l'E1M1
+
+Il n'y a pas de transition douce. Le changement se fait dans le bruit, un riff de guitare électrique traité par une carte son OPL2, dissonant et parfait, la musique que Bobby Prince a composée pour que vos mains bougent avant que votre tête comprenne.
+
+E1M1. Hangar. Les murs en acier gris, les lumières ambrées, les ombres qui n'attendent pas qu'on leur demande. Gérard connaît chaque couloir de ce niveau comme il connaît le chemin vers sa cuisine, dans le noir, sans réfléchir, par pure mémoire corporelle.
+
+Quelque chose grogne dans l'ombre à sa gauche.
+
+Un Imp. Silhouette brune, yeux oranges, ce mouvement particulier en crabe qui précède toujours le lancer de boule de feu. Gérard connaît ce mouvement. Il l'a vu dix mille fois. Il s'écarte sur la droite avant même que la boule ne parte.
+
+Les mains d'un homme de soixante ans peuvent encore avoir les réflexes d'un gamin de dix-neuf ans.
+
+Il ne savait pas que ça lui manquait autant.

@@ -1,0 +1,21 @@
+---
+scene: arrival-thoughts
+chapter: chapter-2-gobliiins
+character: gerard
+portrait: curious
+layers: [surface, memory, emotion, wisdom]
+---
+
+# Pensées de Gérard : Arrivée
+
+## Surface
+"Gobliiins. Avec trois i. Je me souviens même de cette précision idiote qui me rendait fou."
+
+## Mémoire
+"1992. Mon cousin Nicolas avait le jeu avant moi. J'avais regardé par-dessus son épaule pendant trois heures sans souffler mot, mémorisant chaque solution. Et puis j'avais quand même refait tout depuis le début quand j'avais eu ma propre copie."
+
+## Émotion
+"Il y a quelque chose de réconfortant dans un monde dont on connaît les règles. Même absurdes. Surtout absurdes, peut-être."
+
+## Sagesse discrète
+"Les puzzles gobelin n'avaient pas de solution logique au sens cartésien. Ils avaient une logique de sentiment, l'objet allait là parce que ça paraissait juste. C'est peut-être ça que j'ai désappris en vieillissant."

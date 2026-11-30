@@ -1,0 +1,26 @@
+---
+scene: goblin-encounter
+chapter: chapter-2-gobliiins
+mood: playful
+image: /content/chapters/chapter-2-gobliiins/assets/backgrounds/goblin-clearing.jpg
+---
+
+# Narration : La Rencontre
+
+Ils sont trois, comme toujours. Hooter au chapeau pointu, sourcils froncés en permanence avec cet air de quelqu'un qui vient de comprendre quelque chose d'ennuyeux. Dwayne à la peau bleue, regard en coin, le genre à penser plus vite qu'il ne parle et à le regretter. Et le troisième, Toudoux, qui est en train de se disputer avec un champignon.
+
+Gérard les observe, immobile, avec le sentiment précis d'assister à quelque chose d'à la fois absurde et profondément cohérent.
+
+C'est exactement Gobliiins. La friction comme état naturel. La coopération malgré tout. La solution qui émerge du chaos par la grâce d'une logique que personne n'aurait pu prédire en partant.
+
+"Bonjour," dit Gérard, parce qu'il faut bien commencer quelque part.
+
+Hooter se retourne. Ses yeux s'écarquillent, autant que des yeux de gobelin peuvent s'écarquiller, ce qui fait environ trente pour cent de plus que la normale.
+
+"Un humain. Avec des chaussures."
+
+Dwayne : "Il a l'air perdu ou stupide."
+
+Gérard : "Les deux, possiblement."
+
+Ce qui, apparemment, est exactement la bonne réponse.

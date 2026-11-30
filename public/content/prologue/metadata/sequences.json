@@ -1,0 +1,52 @@
+{
+  "sequences": [
+    {
+      "id": "bedroom-opening",
+      "type": "narration",
+      "sceneId": "bedroom",
+      "background": "bedroom-night",
+      "characters": [{ "character": "gerard-neutral", "position": "center", "scale": 1.0 }],
+      "transitions": { "in": "fade", "out": "dissolve" },
+      "duration": 6000,
+      "content": "prologue/scenes/bedroom/narration.txt"
+    },
+    {
+      "id": "flashback-games",
+      "type": "cinematic",
+      "sceneId": "flashback",
+      "background": "crt-screen-glow",
+      "transitions": { "in": "pixelate", "out": "pixelate" },
+      "duration": 5000,
+      "content": "prologue/scenes/flashback/narration.txt"
+    },
+    {
+      "id": "gerard-thoughts-opening",
+      "type": "thought",
+      "sceneId": "bedroom",
+      "background": "bedroom-night",
+      "characters": [{ "character": "gerard-nostalgic", "position": "center", "scale": 1.0 }],
+      "transitions": { "in": "fade", "out": "fade" },
+      "duration": 4000,
+      "content": "prologue/scenes/bedroom/thoughts.txt"
+    },
+    {
+      "id": "screen-awakens",
+      "type": "cinematic",
+      "sceneId": "summon",
+      "background": "pc-screen-flicker",
+      "transitions": { "in": "dissolve", "out": "pixelate" },
+      "duration": 4500,
+      "content": "prologue/scenes/summon/narration.txt"
+    },
+    {
+      "id": "the-pull",
+      "type": "narration",
+      "sceneId": "summon",
+      "background": "vortex-purple",
+      "characters": [{ "character": "gerard-determined", "position": "center", "scale": 1.2 }],
+      "transitions": { "in": "dissolve", "out": "fade" },
+      "duration": 5000,
+      "content": "prologue/scenes/summon/pull.txt"
+    }
+  ]
+}

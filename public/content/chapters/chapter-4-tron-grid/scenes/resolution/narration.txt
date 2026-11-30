@@ -1,0 +1,26 @@
+---
+scene: resolution
+chapter: chapter-4-tron-grid
+mood: triumphant-electric
+image: /content/chapters/chapter-4-tron-grid/assets/backgrounds/grid-exit.jpg
+---
+
+# Narration : La Déresolution
+
+Les quatre circuits s'activent dans l'ordre exact. Une note tenue, basse, traverse la Grille de gauche à droite comme une onde de confirmation.
+
+La porte de sortie s'ouvre, une colonne de lumière blanche, haute et étroite, à l'extrémité d'une ligne droite qui mène nulle part et partout à la fois. La disquette apparaît flottante à mi-hauteur, tournant lentement sur elle-même, 3½ pouces de plastique noir ornée d'une étiquette calligraphiée à la main.
+
+SAUVEGARDE.
+
+Gérard la prend. Elle est froide. Elle a le poids d'une responsabilité.
+
+Le programme qui l'a guidé, celui aux traits de lumière, à la voix plate et précise, s'approche une dernière fois.
+
+"Les Utilisateurs croient aux programmes", dit-il. "Les programmes croient aux Utilisateurs. La foi, c'est une boucle."
+
+Puis il disparaît, pixel par pixel, ligne par ligne, dans l'ordre inverse de celui dont Gérard était apparu.
+
+La Grille reste.
+
+Elle restera toujours.

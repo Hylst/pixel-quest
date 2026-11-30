@@ -1,0 +1,88 @@
+[
+  {
+    "id": "arrival-forest",
+    "type": "cinematic",
+    "duration": 7000,
+    "background": "/content/chapters/chapter-2-gobliiins/assets/backgrounds/medieval-forest-morning.jpg",
+    "transitions": { "in": "fade", "out": "dissolve" },
+    "narrationRef": "scenes/arrival/narration.txt"
+  },
+  {
+    "id": "arrival-thoughts",
+    "type": "thought",
+    "duration": 6000,
+    "background": "/content/chapters/chapter-2-gobliiins/assets/backgrounds/medieval-forest-morning.jpg",
+    "characters": [
+      {
+        "character": "gerard",
+        "portrait": "curious",
+        "position": "left",
+        "scale": 1,
+        "offset": { "x": 0, "y": 0 }
+      }
+    ],
+    "transitions": { "in": "fade", "out": "fade" },
+    "thoughtsRef": "scenes/arrival/thoughts.txt"
+  },
+  {
+    "id": "goblin-encounter",
+    "type": "narration",
+    "duration": 5000,
+    "background": "/content/chapters/chapter-2-gobliiins/assets/backgrounds/goblin-clearing.jpg",
+    "characters": [
+      {
+        "character": "goblin-trio",
+        "position": "right",
+        "scale": 0.9,
+        "offset": { "x": 0, "y": 20 }
+      }
+    ],
+    "transitions": { "in": "slide", "out": "fade" },
+    "narrationRef": "scenes/exploration/goblin-encounter.txt"
+  },
+  {
+    "id": "choice-approach",
+    "type": "choice",
+    "background": "/content/chapters/chapter-2-gobliiins/assets/backgrounds/goblin-clearing.jpg",
+    "transitions": { "in": "fade", "out": "fade" }
+  },
+  {
+    "id": "puzzle-intro",
+    "type": "narration",
+    "duration": 4000,
+    "background": "/content/chapters/chapter-2-gobliiins/assets/backgrounds/sorcerer-door.jpg",
+    "transitions": { "in": "slide", "out": "pixelate" },
+    "narrationRef": "scenes/exploration/puzzle-intro.txt"
+  },
+  {
+    "id": "game-puzzle",
+    "type": "game",
+    "background": "/content/chapters/chapter-2-gobliiins/assets/backgrounds/sorcerer-door.jpg",
+    "transitions": { "in": "pixelate", "out": "pixelate" }
+  },
+  {
+    "id": "resolution-victory",
+    "type": "cinematic",
+    "duration": 5000,
+    "background": "/content/chapters/chapter-2-gobliiins/assets/backgrounds/forest-sunset.jpg",
+    "characters": [
+      {
+        "character": "gerard",
+        "portrait": "victorious",
+        "position": "center",
+        "scale": 1.1,
+        "offset": { "x": 0, "y": -30 }
+      }
+    ],
+    "transitions": { "in": "pixelate", "out": "fade" },
+    "narrationRef": "scenes/resolution/narration.txt"
+  },
+  {
+    "id": "resolution-thoughts",
+    "type": "thought",
+    "duration": 5000,
+    "background": "/content/chapters/chapter-2-gobliiins/assets/backgrounds/forest-sunset.jpg",
+    "transitions": { "in": "fade", "out": "fade" },
+    "thoughtsRef": "scenes/resolution/thoughts.txt"
+  }
+]

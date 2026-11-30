@@ -1,0 +1,21 @@
+---
+scene: resolution-thoughts
+chapter: chapter-3-doom-corridors
+character: gerard
+portrait: exhausted
+layers: [surface, memory, emotion, wisdom]
+---
+
+# Pensées de Gérard : Résolution
+
+## Surface
+"J'ai survécu à E1M1 avec 47% de santé restante. À l'époque, c'était décevant. Là, c'est miraculeux."
+
+## Mémoire
+"Ma dernière vraie partie de DOOM remonte à peut-être vingt ans. Et pourtant, les réflexes. Le strafing gauche-droite. L'angle d'approche des portes. Tout était là, quelque part dans les couches basses de la mémoire musculaire, sous les couches de PowerPoint et de réunions Zoom."
+
+## Émotion
+"Je suis épuisé et je me sens plus vivant que depuis longtemps. Ce paradoxe a un nom. Je l'ai juste oublié."
+
+## Sagesse discrète
+"On ne perd pas vraiment ce qu'on a vraiment appris. On l'archive seulement. Il suffit parfois d'une porte d'acier grise et d'un riff de guitare synthétique pour rouvrir les archives."

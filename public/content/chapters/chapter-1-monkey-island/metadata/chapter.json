@@ -1,0 +1,27 @@
+{
+  "id": "chapter-1-monkey-island",
+  "number": 1,
+  "title": "L'Île aux Singes",
+  "subtitle": "La Première Aventure de Gérard",
+  "homage": "The Secret of Monkey Island (LucasArts, 1990)",
+  "era": "1990",
+  "themes": [
+    "nostalgie",
+    "aventure",
+    "découverte",
+    "solitude"
+  ],
+  "mood": "adventurous",
+  "colorPalette": {
+    "primary": "#FF9900",
+    "secondary": "#00CCFF",
+    "accent": "#FFD700",
+    "background": "#1A1A2E"
+  },
+  "music": {
+    "ambient": "/content/chapters/chapter-1-monkey-island/audio/ambiance-tropical.mp3",
+    "tension": "/content/chapters/chapter-1-monkey-island/audio/tension-search.mp3",
+    "victory": "/content/chapters/chapter-1-monkey-island/audio/victory-key-found.mp3"
+  },
+  "description": "Gérard arrive sur une île tropicale paradisiaque, inspirée de Melee Island. Il doit résoudre l'énigme du coffre en explorant la plage comme dans les jeux point-and-click classiques."
+}

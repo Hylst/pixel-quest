@@ -1,0 +1,29 @@
+{
+  "id": "chapter-6-prince-of-persia",
+  "number": 6,
+  "title": "Le Palais des Ombres",
+  "subtitle": "Le Dernier Saut de Gérard",
+  "homage": "Prince of Persia (Jordan Mechner, 1989)",
+  "era": "1989",
+  "themes": ["temps qui passe", "le dernier défi", "grâce acquise", "l'au-delà du jeu"],
+  "mood": "elegiac",
+  "colorPalette": {
+    "primary": "#C5A028",
+    "secondary": "#1A0A00",
+    "accent": "#FF3300",
+    "background": "#0A0500"
+  },
+  "music": {
+    "ambient": "/content/chapters/chapter-6-prince-of-persia/audio/palace-ambient.mp3",
+    "tension": "/content/chapters/chapter-6-prince-of-persia/audio/sands-of-time.mp3",
+    "victory": "/content/chapters/chapter-6-prince-of-persia/audio/princess-saved.mp3"
+  },
+  "reward": {
+    "emoji": "⏳",
+    "name": "Le Sablier Inversé",
+    "lore": "Un sablier dont le sable remonte. Jordan Mechner avait tout compris sur le temps. Gérard met trente ans à le comprendre aussi."
+  },
+  "description": "Le palais du Prince. Les dalles de pierre dorée, les pièges à lames, les fossés qui demandent un timing parfait. C'est le niveau final, pas parce qu'il est le plus difficile, mais parce qu'il pose la vraie question : que fait-on quand on a tout traversé ?",
+  "previousChapter": "chapter-5-lemmings",
+  "nextChapter": "epilogue"
+}

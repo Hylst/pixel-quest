@@ -1,0 +1,78 @@
+[
+  {
+    "id": "materialization",
+    "type": "cinematic",
+    "duration": 8000,
+    "background": "/content/chapters/chapter-4-tron-grid/assets/backgrounds/grid-materialization.jpg",
+    "transitions": { "in": "pixelate", "out": "dissolve" },
+    "narrationRef": "scenes/materialization/narration.txt"
+  },
+  {
+    "id": "materialization-thoughts",
+    "type": "thought",
+    "duration": 6000,
+    "background": "/content/chapters/chapter-4-tron-grid/assets/backgrounds/grid-infinite.jpg",
+    "characters": [
+      {
+        "character": "gerard",
+        "portrait": "curious",
+        "position": "center",
+        "scale": 1,
+        "offset": { "x": 0, "y": 0 }
+      }
+    ],
+    "transitions": { "in": "fade", "out": "fade" },
+    "thoughtsRef": "scenes/materialization/thoughts.txt"
+  },
+  {
+    "id": "program-encounter",
+    "type": "dialogue",
+    "duration": 6000,
+    "background": "/content/chapters/chapter-4-tron-grid/assets/backgrounds/grid-junction.jpg",
+    "characters": [
+      {
+        "character": "tron-program",
+        "position": "right",
+        "scale": 1,
+        "offset": { "x": 0, "y": 0 }
+      },
+      {
+        "character": "gerard",
+        "portrait": "curious",
+        "position": "left",
+        "scale": 0.9,
+        "offset": { "x": 0, "y": 10 }
+      }
+    ],
+    "transitions": { "in": "fade", "out": "fade" },
+    "dialogueRef": "metadata/dialogues.json#program-encounter"
+  },
+  {
+    "id": "choice-sequence",
+    "type": "choice",
+    "background": "/content/chapters/chapter-4-tron-grid/assets/backgrounds/grid-switches.jpg",
+    "transitions": { "in": "fade", "out": "fade" }
+  },
+  {
+    "id": "game-switches",
+    "type": "game",
+    "background": "/content/chapters/chapter-4-tron-grid/assets/backgrounds/grid-switches.jpg",
+    "transitions": { "in": "pixelate", "out": "pixelate" }
+  },
+  {
+    "id": "derez-sequence",
+    "type": "cinematic",
+    "duration": 5000,
+    "background": "/content/chapters/chapter-4-tron-grid/assets/backgrounds/grid-derez.jpg",
+    "transitions": { "in": "pixelate", "out": "fade" },
+    "narrationRef": "scenes/resolution/narration.txt"
+  },
+  {
+    "id": "resolution-thoughts",
+    "type": "thought",
+    "duration": 5000,
+    "background": "/content/chapters/chapter-4-tron-grid/assets/backgrounds/grid-exit.jpg",
+    "transitions": { "in": "fade", "out": "fade" },
+    "thoughtsRef": "scenes/resolution/thoughts.txt"
+  }
+]

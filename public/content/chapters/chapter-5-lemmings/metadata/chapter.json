@@ -1,0 +1,29 @@
+{
+  "id": "chapter-5-lemmings",
+  "number": 5,
+  "title": "La Marche des Lemmings",
+  "subtitle": "Gérard et la Responsabilité",
+  "homage": "Lemmings (DMA Design, 1991)",
+  "era": "1991",
+  "themes": ["responsabilité", "sacrifice", "collectif", "décision sous pression"],
+  "mood": "melancholic-tender",
+  "colorPalette": {
+    "primary": "#4CAF50",
+    "secondary": "#795548",
+    "accent": "#FFEB3B",
+    "background": "#0D1117"
+  },
+  "music": {
+    "ambient": "/content/chapters/chapter-5-lemmings/audio/march-melancholic.mp3",
+    "tension": "/content/chapters/chapter-5-lemmings/audio/crowd-approach.mp3",
+    "victory": "/content/chapters/chapter-5-lemmings/audio/lemmings-saved.mp3"
+  },
+  "reward": {
+    "emoji": "🏳️",
+    "name": "Le Drapeau du Berger",
+    "lore": "Un drapeau blanc minuscule qu'on plante pour indiquer la sortie. Gérard le garde comme rappel que parfois, guider est plus courageux que combattre."
+  },
+  "description": "Une colonne de lemmings marche vers le vide avec la confiance totale et tragique de ceux qui n'ont jamais appris à douter. Gérard doit choisir le chemin qui les sauvera, tous, si possible, quelques-uns, si nécessaire.",
+  "previousChapter": "chapter-4-tron-grid",
+  "nextChapter": "chapter-6-prince-of-persia"
+}

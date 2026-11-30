@@ -1,0 +1,29 @@
+{
+  "id": "chapter-2-gobliiins",
+  "number": 2,
+  "title": "Les Gobelins Farceurs",
+  "subtitle": "Gérard et l'Énigme du Sorcier",
+  "homage": "Gobliiins (Coktel Vision, 1991)",
+  "era": "1991",
+  "themes": ["coopération", "logique absurde", "patience", "ingéniosité"],
+  "mood": "whimsical",
+  "colorPalette": {
+    "primary": "#8B4513",
+    "secondary": "#228B22",
+    "accent": "#FF6347",
+    "background": "#1A120B"
+  },
+  "music": {
+    "ambient": "/content/chapters/chapter-2-gobliiins/audio/forest-medieval.mp3",
+    "tension": "/content/chapters/chapter-2-gobliiins/audio/puzzle-tension.mp3",
+    "victory": "/content/chapters/chapter-2-gobliiins/audio/goblin-cheer.mp3"
+  },
+  "reward": {
+    "emoji": "🧩",
+    "name": "La Pièce du Puzzle",
+    "lore": "Un fragment de bois sculpté, arraché à la porte du sorcier. Il représente une tête de gobelin ricanant, ou peut-être Gérard lui-même, difficile à dire."
+  },
+  "description": "Gérard se retrouve dans une forêt médiévale peuplée de gobelins capricieux. Pour progresser, il doit assembler les bons objets dans le bon ordre, exactement comme dans ce jeu de puzzle exaspérant et magnifique qu'il adorait gamin.",
+  "previousChapter": "chapter-1-monkey-island",
+  "nextChapter": "chapter-3-doom-corridors"
+}

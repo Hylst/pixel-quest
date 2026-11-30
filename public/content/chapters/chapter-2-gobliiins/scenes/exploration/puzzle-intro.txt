@@ -1,0 +1,20 @@
+---
+scene: puzzle-intro
+chapter: chapter-2-gobliiins
+mood: focused
+image: /content/chapters/chapter-2-gobliiins/assets/backgrounds/sorcerer-door.jpg
+---
+
+# Narration : Devant la Porte du Sorcier
+
+La porte du sorcier Niak est sculptée dans un roc noir poli, ornée de symboles gobelin qui ressemblent de loin à des gribouillis d'enfant et de près à des gribouillis d'enfant légèrement plus complexes. Elle est fermée. Naturellement.
+
+Devant elle, disposés avec une négligence étudiée qui est en réalité un ordre précis, trois objets attendent. Un champignon violet. Un parchemin roulé. Un chapeau pointu à clochette.
+
+Gérard les connaît. Ou plutôt, il connaît ce type de situation. La combinaison d'inventaire. Le puzzle de logique émotionnelle. L'objet A qui active l'objet B qui débloque l'objet C qui ouvre la porte. La séquence n'est pas aléatoire. Elle suit une règle que la forêt connaît et que lui doit retrouver.
+
+Il pose les mains sur ses genoux, incline la tête.
+
+C'est un jeu. C'était un jeu. C'est encore un jeu.
+
+Il commence.

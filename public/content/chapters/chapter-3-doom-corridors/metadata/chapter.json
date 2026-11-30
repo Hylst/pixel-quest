@@ -1,0 +1,29 @@
+{
+  "id": "chapter-3-doom-corridors",
+  "number": 3,
+  "title": "Les Couloirs Infernaux",
+  "subtitle": "Gérard contre les Démons de l'E1M1",
+  "homage": "DOOM (id Software, 1993)",
+  "era": "1993",
+  "themes": ["survie", "adrénaline", "dépassement", "chaos maîtrisé"],
+  "mood": "intense",
+  "colorPalette": {
+    "primary": "#CC0000",
+    "secondary": "#333333",
+    "accent": "#FF4400",
+    "background": "#0A0A0A"
+  },
+  "music": {
+    "ambient": "/content/chapters/chapter-3-doom-corridors/audio/e1m1-ambient.mp3",
+    "tension": "/content/chapters/chapter-3-doom-corridors/audio/demon-approach.mp3",
+    "victory": "/content/chapters/chapter-3-doom-corridors/audio/level-clear.mp3"
+  },
+  "reward": {
+    "emoji": "🔫",
+    "name": "Le Super Fusil à Pompe",
+    "lore": "Impossible à rapporter dans le monde réel, les douaniers auraient des questions. Gérard le garde dans ses souvenirs, ce qui est plus pratique et moins lourd."
+  },
+  "description": "Les portes de l'E1M1 s'ouvrent. L'odeur de soufre pixel est presque réelle. Gérard doit traverser les couloirs en évitant les démons tout en maintenant une dignité relative pour un homme de son âge qui court en sous-vêtements virtuels.",
+  "previousChapter": "chapter-2-gobliiins",
+  "nextChapter": "chapter-4-tron-grid"
+}

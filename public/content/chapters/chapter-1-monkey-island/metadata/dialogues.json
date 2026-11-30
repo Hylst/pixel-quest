@@ -1,0 +1,37 @@
+[
+  {
+    "id": "parrot-greeting",
+    "character": "Perroquet",
+    "portrait": "/content/chapters/chapter-1-monkey-island/assets/characters/parrot-idle.jpg",
+    "text": "PIECES DE HUIT ! PIECES DE HUIT !",
+    "emotion": "surprised"
+  },
+  {
+    "id": "parrot-secondary",
+    "character": "Perroquet",
+    "portrait": "/content/chapters/chapter-1-monkey-island/assets/characters/parrot-thinking.jpg",
+    "text": "Caw... Ca va, toi aussi ? Tu as l'air perdu.",
+    "emotion": "neutral"
+  },
+  {
+    "id": "ghost-pirate-intro",
+    "character": "Fantome du Pirate",
+    "portrait": "/content/chapters/chapter-1-monkey-island/assets/characters/pirate-ghost.jpg",
+    "text": "Argh ! Tiens, un nouvel arrivant ! Bienvenu dans nos domaines, voyageur ephemere.",
+    "emotion": "angry"
+  },
+  {
+    "id": "ghost-pirate-hint",
+    "character": "Fantome du Pirate",
+    "portrait": "/content/chapters/chapter-1-monkey-island/assets/characters/pirate-ghost.jpg",
+    "text": "Si tu cherches ce qu'il y a dans le coffre, mon ami, tu dois d'abord trouver ce qui l'ouvre. Les indices sont eparpilles comme mon trésor.",
+    "emotion": "thoughtful"
+  },
+  {
+    "id": "gerard-to-self-beginning",
+    "character": "Gerard (pensees)",
+    "portrait": "/content/chapters/chapter-1-monkey-island/assets/characters/gerard-wondering.jpg",
+    "text": "Un fantome de pirate. Bien sur qu'il y a un fantome de pirate. Comment ça que ce monde decide de me tester ?",
+    "emotion": "surprised"
+  }
+]

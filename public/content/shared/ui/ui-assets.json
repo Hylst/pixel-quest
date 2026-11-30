@@ -1,0 +1,60 @@
+{
+  "dialogueBoxes": {
+    "default": {
+      "file": "/content/shared/ui/dialogue-box-default.png",
+      "style": "retro-lucasarts",
+      "description": "Boîte de dialogue style LucasArts, bords arrondis, fond sombre semi-transparent, bordure dorée fine",
+      "dimensions": { "width": 600, "maxHeight": 160 },
+      "fontStyle": "pixel-serif",
+      "colorScheme": { "background": "#1a1a2e", "border": "#f59e0b", "text": "#f1f5f9" }
+    },
+    "thought": {
+      "file": "/content/shared/ui/thought-bubble.png",
+      "style": "comic-bubble",
+      "description": "Bulle de pensée en nuage, pointillés, fond violet très sombre",
+      "colorScheme": { "background": "#1e1b4b", "border": "#a855f7", "text": "#e9d5ff" }
+    },
+    "narrator": {
+      "file": "/content/shared/ui/narrator-box.png",
+      "style": "cinematic-bar",
+      "description": "Barre cinématique pleine largeur pour la narration, fond noir absolu, texte crème",
+      "colorScheme": { "background": "#000000", "border": "none", "text": "#fef3c7" }
+    }
+  },
+  "buttons": {
+    "primary": {
+      "idle": "/content/shared/ui/btn-primary-idle.png",
+      "hover": "/content/shared/ui/btn-primary-hover.png",
+      "active": "/content/shared/ui/btn-primary-active.png",
+      "colorScheme": { "background": "#22d3ee", "text": "#0f172a", "border": "#67e8f9" }
+    },
+    "secondary": {
+      "idle": "/content/shared/ui/btn-secondary-idle.png",
+      "hover": "/content/shared/ui/btn-secondary-hover.png",
+      "colorScheme": { "background": "transparent", "text": "#22d3ee", "border": "#22d3ee" }
+    }
+  },
+  "inventorySlot": {
+    "empty": "/content/shared/ui/inventory-slot-empty.png",
+    "filled": "/content/shared/ui/inventory-slot-filled.png",
+    "highlighted": "/content/shared/ui/inventory-slot-highlight.png",
+    "style": "pixelated-frame"
+  },
+  "progressElements": {
+    "chapterDot": {
+      "completed": "/content/shared/ui/dot-completed.png",
+      "current": "/content/shared/ui/dot-current.png",
+      "locked": "/content/shared/ui/dot-locked.png"
+    },
+    "healthBar": {
+      "background": "/content/shared/ui/health-bar-bg.png",
+      "fill": "/content/shared/ui/health-bar-fill.png"
+    }
+  },
+  "overlays": {
+    "vignette": "/content/shared/ui/vignette.png",
+    "scanlines": "/content/shared/ui/scanlines.png",
+    "crtCurve": "/content/shared/ui/crt-curve.png",
+    "pixelDust": "/content/shared/ui/pixel-dust.png"
+  }
+}
