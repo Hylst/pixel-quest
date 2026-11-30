@@ -1,44 +1,48 @@
 "use client"
 
+import type { GameProgress } from "@/lib/types"
+
 export interface CloudSaveData {
   userId: string
-  gameProgress: {
-    completedChapters: boolean[]
-    currentChapter: number
-    achievements: string[]
-    inventory: string[]
-    stats: {
-      totalPlayTime: number
-      gamesPlayed: number
-      gamesWon: number
-      chaptersCompleted: number
-    }
-    playerProfile: {
-      name: string
-      avatar: string
-    }
-  }
+  gameProgress: GameProgress
   lastSaved: string
   version: string
 }
 
 const SAVE_KEY = "pixelquest_cloud_save"
 
-export function saveToCloud(data: Partial<CloudSaveData["gameProgress"]>): Promise<boolean> {
+function emptyProgress(): GameProgress {
+  return {
+    currentChapter: null,
+    unlockedChapters: [0],
+    inventory: [],
+    achievements: [],
+    stats: {
+      chaptersCompleted: 0,
+      totalChapters: 6,
+      gamesPlayed: 0,
+      successRate: 100,
+      playTime: 0,
+    },
+  }
+}
+
+export function saveToCloud(data: Partial<GameProgress>): Promise<boolean> {
   return new Promise((resolve) => {
     try {
       const existing = loadFromCloud()
+      const base = existing?.gameProgress ?? emptyProgress()
       const updated: CloudSaveData = {
         userId: existing?.userId || `player_${Date.now()}`,
         gameProgress: {
-          ...existing?.gameProgress,
+          ...base,
           ...data,
-        } as CloudSaveData["gameProgress"],
+          stats: { ...base.stats, ...data.stats },
+        },
         lastSaved: new Date().toISOString(),
         version: "1.0.0",
       }
       localStorage.setItem(SAVE_KEY, JSON.stringify(updated))
-      console.log("Sauvegarde cloud réussie")
       resolve(true)
     } catch (error) {
       console.error("Erreur sauvegarde cloud:", error)
@@ -71,7 +75,6 @@ export function deleteCloudSave(): Promise<boolean> {
   return new Promise((resolve) => {
     try {
       localStorage.removeItem(SAVE_KEY)
-      console.log("Sauvegarde cloud supprimée")
       resolve(true)
     } catch (error) {
       console.error("Erreur suppression cloud:", error)

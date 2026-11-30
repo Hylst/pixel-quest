@@ -49,7 +49,7 @@ export default function Home() {
 
   const handleChapterComplete = (chapterIndex: number) => {
     const chapterReward = chapters[chapterIndex].reward
-    const newInventory = [...inventory, chapterReward]
+    const newInventory = inventory.includes(chapterReward) ? inventory : [...inventory, chapterReward]
 
     const achievementId = getAchievementForChapter(chapterIndex)
     const newAchievements = achievements.map((ach) =>

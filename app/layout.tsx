@@ -34,6 +34,9 @@ export const metadata: Metadata = {
       "Gérard, 62 ans, retraité et nostalgique, se retrouve piégé dans ses jeux préférés. Une aventure interactive rétro en six chapitres.",
     images: ["/pixel-quest/og-image.png"],
   },
+  alternates: {
+    canonical: "https://games.hylst.fr/pixel-quest/",
+  },
   icons: {
     icon: [
       {
@@ -56,6 +59,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr">
+      <head>
+        <meta property="og:image:type" content="image/png" />
+      </head>
       <body className={`${pressStart.variable} ${vt323.variable} font-sans antialiased`}>
         {children}
       </body>

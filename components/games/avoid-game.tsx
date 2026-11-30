@@ -145,7 +145,7 @@ export function AvoidGame({ game, onSuccess }: AvoidGameProps) {
 
     if (collision) {
       playSound("fail")
-      screenShake("strong")
+      screenShake("heavy")
       flashScreen("#ff0000", 200)
       const damage = 25
       setHealth((h) => {

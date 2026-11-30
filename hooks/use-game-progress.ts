@@ -22,8 +22,16 @@ export function useGameProgress(totalChapters: number) {
         const progress: GameProgress = JSON.parse(saved)
         setUnlockedChapters(progress.unlockedChapters || [0])
         setInventory(progress.inventory || [])
-        setAchievements(progress.achievements || defaultAchievements)
-        setStats(progress.stats || stats)
+        // Fusionne les succes enregistres avec la liste courante : une sauvegarde
+        // ancienne ou vide ne doit pas effacer les succes disponibles.
+        const savedAchievements = Array.isArray(progress.achievements) ? progress.achievements : []
+        setAchievements(
+          defaultAchievements.map((achievement) => {
+            const previous = savedAchievements.find((item) => item.id === achievement.id)
+            return previous ? { ...achievement, unlocked: Boolean(previous.unlocked) } : achievement
+          }),
+        )
+        setStats({ ...stats, ...progress.stats })
       } catch (error) {
         console.error("Failed to load progress:", error)
       }

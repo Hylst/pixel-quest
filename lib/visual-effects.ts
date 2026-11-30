@@ -1,6 +1,6 @@
 // Visual effects library for enhanced game feedback
 
-export type ParticleType = "success" | "fail" | "sparkle" | "explosion" | "coin"
+export type ParticleType = "success" | "fail" | "sparkle" | "explosion" | "coin" | "magic"
 
 interface Particle {
   id: number
@@ -28,7 +28,8 @@ export function createParticles(
     fail: ["💥", "💢", "😵", "💨"],
     sparkle: ["✨", "💫", "⚡"],
     explosion: ["💥", "🔥", "💨"],
-    coin: ["🪙", "💰", "💎"]
+    coin: ["🪙", "💰", "💎"],
+    magic: ["✨", "💫", "🌟", "🔮"]
   }
 
   const emojis = emojiMap[type]

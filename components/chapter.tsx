@@ -31,6 +31,12 @@ export function Chapter({ chapter, chapterIndex, totalChapters, onComplete, onBa
 
   const handleBack = () => {
     playSound("click")
+    // Quitter l'ecran de reussite par le menu doit valider le chapitre,
+    // sinon la recompense et le succes seraient perdus.
+    if (step === "success") {
+      onComplete(chapterIndex)
+      return
+    }
     onBack()
   }
 

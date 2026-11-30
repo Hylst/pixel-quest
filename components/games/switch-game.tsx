@@ -54,7 +54,7 @@ export function SwitchGame({ game, onSuccess }: SwitchGameProps) {
       } else {
         playSound("fail")
         setShowError(true)
-        screenShake("strong")
+        screenShake("heavy")
         setTimeout(() => {
           setSwitches([false, false, false, false])
           setSequence([])

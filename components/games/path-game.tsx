@@ -68,7 +68,7 @@ export function PathGame({ game, onSuccess }: PathGameProps) {
       screenShake("light")
     } else {
       playSound("fail")
-      screenShake("strong")
+      screenShake("heavy")
       setTimeout(() => {
         setSelected(null)
         setShowResult(false)

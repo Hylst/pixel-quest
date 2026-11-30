@@ -34,10 +34,13 @@ export function CloudSavePanel({ onClose }: CloudSavePanelProps) {
   }
 
   const handleUpload = async () => {
-    const success = await saveToCloud({
-      completedChapters: JSON.parse(localStorage.getItem("completedChapters") || "[]"),
-      currentChapter: JSON.parse(localStorage.getItem("currentChapter") || "null"),
-    })
+    let progress = {}
+    try {
+      progress = JSON.parse(localStorage.getItem("gameProgress") || "{}")
+    } catch {
+      progress = {}
+    }
+    const success = await saveToCloud(progress)
     if (success) {
       setLastAction("Sauvegarde envoyée")
       loadCloudData()
@@ -95,13 +98,13 @@ export function CloudSavePanel({ onClose }: CloudSavePanelProps) {
                   <div>
                     <p className="text-gray-500 font-retro">Chapitres complétés</p>
                     <p className="text-cyan-400 text-xl font-bold font-display">
-                      {cloudData.gameProgress.chaptersCompleted || 0}
+                      {cloudData.gameProgress.stats?.chaptersCompleted ?? 0}
                     </p>
                   </div>
                   <div>
                     <p className="text-gray-500 font-retro">Succès débloqués</p>
                     <p className="text-cyan-400 text-xl font-bold font-display">
-                      {cloudData.gameProgress.achievements?.length || 0}
+                      {cloudData.gameProgress.achievements?.filter((achievement) => achievement?.unlocked).length ?? 0}
                     </p>
                   </div>
                 </div>

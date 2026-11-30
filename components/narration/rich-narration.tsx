@@ -1,6 +1,6 @@
 "use client"
 
-import { useEffect, useMemo, useRef, useState } from "react"
+import { useEffect, useMemo, useRef, useState, type ElementType } from "react"
 import { parseMarkdown, type MarkdownBlock, type InlineSpan } from "@/lib/markdown"
 
 type AccentColor = "cyan" | "purple" | "amber" | "emerald" | "rose" | "orange" | "fuchsia"
@@ -128,7 +128,7 @@ export function RichNarration({
         }
 
         if (block.type === "heading") {
-          const Tag = (`h${Math.min(block.level + 1, 6)}` as unknown) as keyof JSX.IntrinsicElements
+          const Tag = `h${Math.min(block.level + 1, 6)}` as ElementType
           const sizes: Record<number, string> = {
             1: "text-2xl md:text-3xl font-bold mb-2",
             2: "text-xl md:text-2xl font-semibold mb-2 mt-2",

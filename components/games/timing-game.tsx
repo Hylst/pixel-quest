@@ -82,7 +82,7 @@ export function TimingGame({ game, onSuccess }: TimingGameProps) {
     } else {
       playSound("fail")
       setResult("fail")
-      screenShake("strong")
+      screenShake("heavy")
       setTimeout(() => {
         setResult(null)
         setIsRunning(true)

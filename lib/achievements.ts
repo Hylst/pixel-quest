@@ -1,10 +1,6 @@
-export interface Achievement {
-  id: string
-  title: string
-  description: string
-  icon: string
-  unlocked: boolean
-}
+import type { Achievement } from "@/lib/types"
+
+export type { Achievement }
 
 export const achievements: Achievement[] = [
   {

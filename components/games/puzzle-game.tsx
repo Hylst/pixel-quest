@@ -78,7 +78,7 @@ export function PuzzleGame({ game, onSuccess }: PuzzleGameProps) {
       } else {
         playSound("fail")
         setShowError(true)
-        screenShake("strong")
+        screenShake("heavy")
         setTimeout(() => {
           setSelected([])
           setShowError(false)
