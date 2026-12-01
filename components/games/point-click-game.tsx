@@ -143,7 +143,7 @@ export function PointClickGame({ game, onSuccess }: PointClickGameProps) {
     const y = rect.top + rect.height / 2
 
     setClicks(clicks + 1)
-    setClickedObjects([...clickedObjects, obj.id])
+    setClickedObjects((prev) => (prev.includes(obj.id) ? prev : [...prev, obj.id]))
     setCurrentMessage(obj.message)
     setGerardThought(gerardComments[obj.id] || "Intéressant...")
     playSound("click")
@@ -314,7 +314,7 @@ export function PointClickGame({ game, onSuccess }: PointClickGameProps) {
               onMouseEnter={() => setHoveredObject(obj.id)}
               onMouseLeave={() => setHoveredObject(null)}
               disabled={found || inventory.includes(obj.id)}
-              className={`absolute transition-all duration-200 cursor-pointer text-3xl md:text-4xl ${
+              className={`absolute flex min-h-11 min-w-11 items-center justify-center transition-all duration-200 cursor-pointer text-3xl md:text-4xl ${
                 inventory.includes(obj.id)
                   ? "opacity-30"
                   : clickedObjects.includes(obj.id)

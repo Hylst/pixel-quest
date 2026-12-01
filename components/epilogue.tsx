@@ -122,6 +122,15 @@ export function Epilogue({ onRestart, onMenu, stats, inventory, achievements }: 
 
   return (
     <div className="relative min-h-screen bg-black">
+      {act !== "credits" && (
+        <button
+          type="button"
+          onClick={onMenu}
+          className="absolute top-5 right-5 z-50 rounded-lg border border-white/20 px-3 py-1.5 text-xs uppercase tracking-widest text-white/50 transition-all hover:border-white/40 hover:text-white"
+        >
+          Passer l&apos;épilogue
+        </button>
+      )}
       <CinematicScene
         image={IMAGE[act]}
         imageAlt="Épilogue"

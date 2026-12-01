@@ -28,6 +28,25 @@ d'origine.
 Aucun appel réseau au runtime, aucune clé d'API. La progression reste dans le
 navigateur (`localStorage`).
 
+## Comportement actuel
+
+- Sauvegarde locale versionnée (schéma 2). Au chargement, les chapitres
+  déverrouillés sont ramenés à une suite continue, l'inventaire et les succès
+  sont filtrés, les statistiques bornées. Une sauvegarde future ou illisible est
+  ignorée sans bloquer le jeu, puis réécrite proprement.
+- Le chapitre en cours est mémorisé. Après un rechargement, le menu propose
+  « Reprendre la partie » et rouvre le chapitre depuis son début.
+- Progression du menu alignée sur les chapitres réellement terminés (0/6 au
+  départ, plus de 1/6 artificiel).
+- La couche de grille du chapitre ne bloque plus les boutons des six mini-jeux.
+- Un bouton « Passer le prologue » et un bouton « Passer l'épilogue » évitent
+  tout blocage si un contenu narratif ne se charge pas.
+- Compteur d'objets du point-and-click sans doublons, cibles tactiles d'au moins
+  44 px, visuel de chapitre adapté aux écrans de 320 px.
+- Crédits visibles dans le menu : Geoffroy Streit (Hylst), assistance IA,
+  graphismes générés par IA.
+- Réinitialisation de la progression depuis le menu, avec confirmation.
+
 ## Licence
 
 AGPL-3.0-or-later. Voir `LICENSE`.

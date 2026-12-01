@@ -17,6 +17,7 @@ interface MenuProps {
   chapters: ChapterData[]
   unlockedChapters: number[]
   onStartChapter: (index: number) => void
+  resumeChapter?: number | null
   achievements: Achievement[]
   inventory: string[]
   stats: {
@@ -28,7 +29,7 @@ interface MenuProps {
   }
 }
 
-export function Menu({ chapters, unlockedChapters, onStartChapter, achievements, inventory, stats }: MenuProps) {
+export function Menu({ chapters, unlockedChapters, onStartChapter, resumeChapter, achievements, inventory, stats }: MenuProps) {
   const [showAchievements, setShowAchievements] = useState(false)
   const [showInventory, setShowInventory] = useState(false)
   const [showStats, setShowStats] = useState(false)
@@ -46,7 +47,7 @@ export function Menu({ chapters, unlockedChapters, onStartChapter, achievements,
     }
   }
 
-  const completionPercent = Math.round((unlockedChapters.length / chapters.length) * 100)
+  const completionPercent = Math.round((stats.chaptersCompleted / chapters.length) * 100)
   const unlockedAchievements = achievements.filter((a) => a.unlocked).length
 
   const handleChapterClick = (index: number) => {
@@ -140,7 +141,7 @@ export function Menu({ chapters, unlockedChapters, onStartChapter, achievements,
             <div className="flex items-center gap-4">
               <Trophy className="w-6 h-6 text-cyan-400" />
               <div className="text-cyan-400 font-bold text-sm">
-                Progression: {unlockedChapters.length} / {chapters.length}
+                Progression: {stats.chaptersCompleted} / {chapters.length}
               </div>
             </div>
             <div className="w-64 h-4 bg-gray-900/80 rounded-full overflow-hidden border-2 border-cyan-400/30 shadow-inner">
@@ -153,18 +154,42 @@ export function Menu({ chapters, unlockedChapters, onStartChapter, achievements,
           </div>
         </div>
 
+        {typeof resumeChapter === "number" && unlockedChapters.includes(resumeChapter) && chapters[resumeChapter] && (
+          <Button
+            type="button"
+            onClick={() => onStartChapter(resumeChapter)}
+            className="mb-4 w-full justify-start bg-amber-400 text-gray-900 hover:bg-amber-300 border-2 border-amber-200 py-5 text-left"
+          >
+            <RotateCcw className="w-5 h-5 mr-3 shrink-0" />
+            <span className="min-w-0">
+              <span className="block text-xs uppercase tracking-widest opacity-70">Reprendre la partie</span>
+              <span className="block truncate">{chapters[resumeChapter].title}</span>
+            </span>
+          </Button>
+        )}
+
         <div className="grid gap-4 md:gap-6">
           {chapters.map((chapter, index) => {
             const isUnlocked = unlockedChapters.includes(index)
             return (
               <Card
                 key={index}
-                className={`p-6 transition-all duration-300 border-2 relative overflow-hidden cursor-pointer ${
+                className={`p-6 transition-all duration-300 border-2 relative overflow-hidden cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 ${
                   isUnlocked
                     ? "bg-gray-900/90 border-cyan-400/50 hover:border-cyan-400 shadow-[0_0_20px_rgba(34,211,238,0.2)] hover:scale-[1.01]"
                     : "bg-gray-950/60 border-gray-700 opacity-60 cursor-not-allowed"
                 }`}
+                role="button"
+                tabIndex={isUnlocked ? 0 : -1}
+                aria-disabled={!isUnlocked}
+                aria-label={chapter.title}
                 onClick={() => handleChapterClick(index)}
+                onKeyDown={(event) => {
+                  if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault()
+                    handleChapterClick(index)
+                  }
+                }}
               >
                 <div className="flex items-center gap-4 relative z-10">
                   <div
@@ -176,7 +201,7 @@ export function Menu({ chapters, unlockedChapters, onStartChapter, achievements,
                   >
                     {isUnlocked ? chapter.icon : <Lock className="w-6 h-6" />}
                   </div>
-                  <div className="flex-1">
+                  <div className="min-w-0 flex-1">
                     <h3
                       className={`text-lg md:text-xl font-bold mb-1 leading-tight ${isUnlocked ? "text-cyan-400" : "text-gray-600"}`}
                     >
@@ -185,12 +210,9 @@ export function Menu({ chapters, unlockedChapters, onStartChapter, achievements,
                     <p className="text-sm text-gray-400">{chapter.subtitle}</p>
                   </div>
                   {isUnlocked && (
-                    <Button
-                      type="button"
-                      className="bg-cyan-400 text-gray-900 hover:bg-cyan-300 transition-all hover:scale-105 shadow-lg cursor-pointer"
-                    >
+                    <span className="hidden shrink-0 rounded-md bg-cyan-400 px-4 py-2 text-sm font-medium text-gray-900 shadow-lg sm:inline-flex">
                       Jouer
-                    </Button>
+                    </span>
                   )}
                 </div>
               </Card>
@@ -209,6 +231,9 @@ export function Menu({ chapters, unlockedChapters, onStartChapter, achievements,
             <RotateCcw className="w-4 h-4 mr-2" />
             Réinitialiser la progression
           </Button>
+          <p className="max-w-xl text-center text-xs leading-relaxed text-gray-600">
+            Geoffroy Streit (Hylst), assistance IA. Graphismes générés par IA.
+          </p>
         </div>
       </div>
 

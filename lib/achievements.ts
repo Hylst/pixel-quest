@@ -61,8 +61,8 @@ export const achievements: Achievement[] = [
   },
   {
     id: "speed-runner",
-    title: "Speedrunner",
-    description: "Terminer 3 chapitres sans retour au menu",
+    title: "Vétéran",
+    description: "Terminer 3 chapitres",
     icon: "⚡",
     unlocked: false,
   },

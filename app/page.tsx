@@ -29,6 +29,7 @@ export default function Home() {
     setAchievements,
     stats,
     setStats,
+    savedChapter,
     isLoaded,
     saveProgress,
     resetProgress,
@@ -52,14 +53,20 @@ export default function Home() {
     const newInventory = inventory.includes(chapterReward) ? inventory : [...inventory, chapterReward]
 
     const achievementId = getAchievementForChapter(chapterIndex)
-    const newAchievements = achievements.map((ach) =>
-      ach.id === achievementId || (ach.id === "first-steps" && chapterIndex === 0) ? { ...ach, unlocked: true } : ach,
-    )
+    const completedCount = Math.max(stats.chaptersCompleted, chapterIndex + 1)
+    const newAchievements = achievements.map((ach) => {
+      const unlocked =
+        ach.id === achievementId ||
+        (ach.id === "first-steps" && chapterIndex === 0) ||
+        (ach.id === "speed-runner" && completedCount >= 3) ||
+        (ach.id === "completionist" && completedCount >= chapters.length)
+      return unlocked ? { ...ach, unlocked: true } : ach
+    })
 
     const newStats = {
       ...stats,
-      chaptersCompleted: Math.max(stats.chaptersCompleted, chapterIndex + 1),
-      gamesPlayed: stats.gamesPlayed + 1,
+      chaptersCompleted: completedCount,
+      gamesPlayed: stats.gamesPlayed + (stats.chaptersCompleted > chapterIndex ? 0 : 1),
     }
 
     const nextChapter = chapterIndex + 1
@@ -67,14 +74,6 @@ export default function Home() {
 
     if (nextChapter < chapters.length && !unlockedChapters.includes(nextChapter)) {
       newUnlocked = [...unlockedChapters, nextChapter]
-
-      if (newUnlocked.length === chapters.length) {
-        newAchievements.forEach((ach) => {
-          if (ach.id === "completionist") {
-            ach.unlocked = true
-          }
-        })
-      }
     }
 
     setUnlockedChapters(newUnlocked)
@@ -201,6 +200,7 @@ export default function Home() {
         chapters={chapters}
         unlockedChapters={unlockedChapters}
         onStartChapter={startChapter}
+        resumeChapter={savedChapter}
         achievements={achievements}
         inventory={inventory}
         stats={stats}
@@ -213,6 +213,7 @@ export default function Home() {
       chapters={chapters}
       unlockedChapters={unlockedChapters}
       onStartChapter={startChapter}
+      resumeChapter={savedChapter}
       achievements={achievements}
       inventory={inventory}
       stats={stats}

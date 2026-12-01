@@ -38,7 +38,7 @@ export function ChapterStory({ chapter, chapterIndex, onContinue }: ChapterStory
     <div className="min-h-screen flex flex-col items-center justify-center p-4 animate-fade-in relative z-10">
       <div className="max-w-5xl w-full">
         {/* Hero Image with parallax effect */}
-        <div className="relative w-full aspect-[21/9] mt-12 md:mt-0 mb-8 rounded-2xl overflow-hidden shadow-2xl border-4 border-cyan-400/50 group">
+        <div className="relative w-full aspect-[16/10] sm:aspect-[21/9] mt-12 md:mt-0 mb-8 rounded-2xl overflow-hidden shadow-2xl border-4 border-cyan-400/50 group">
           {chapter.image && (
             <Image
               src={chapter.image}

@@ -90,7 +90,11 @@ export function Chapter({ chapter, chapterIndex, totalChapters, onComplete, onBa
 
       {step === "choice" && <ChapterChoices chapter={chapter} onChoice={() => setStep("game")} />}
 
-      {step === "game" && <MiniGame game={chapter.game} onSuccess={handleGameSuccess} />}
+      {step === "game" && (
+        <div className="relative z-10">
+          <MiniGame game={chapter.game} onSuccess={handleGameSuccess} />
+        </div>
+      )}
 
       {step === "success" && (
         <ChapterSuccess

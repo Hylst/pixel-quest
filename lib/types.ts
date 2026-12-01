@@ -19,6 +19,8 @@ export interface ChapterData {
 }
 
 export interface GameProgress {
+  version?: number
+  savedAt?: string
   currentChapter: number | null
   unlockedChapters: number[]
   inventory: string[]
