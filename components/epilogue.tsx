@@ -392,10 +392,13 @@ function ActBody({
         <p className="text-[10px] uppercase tracking-[0.2em] text-amber-200/70 mb-2">
           Écrit et développé par
         </p>
-        <p className="text-xl font-bold text-amber-100">Geoffroy Streit</p>
+        <p className="text-xl font-bold text-amber-100">Geoffroy Streit (Hylst)</p>
         <p className="text-xs text-white/50 mt-2 leading-relaxed max-w-md mx-auto">
           Adaptateur de littérature, de jeux de rôle et de code. Cette aventure est libre,
           gratuite, et fut écrite pour le seul plaisir de raconter.
+        </p>
+        <p className="text-xs text-amber-200/60 mt-3 leading-relaxed max-w-md mx-auto">
+          Avec l&apos;assistance d&apos;une IA. Graphismes générés par IA.
         </p>
       </div>
 
