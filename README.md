@@ -43,8 +43,8 @@ navigateur (`localStorage`).
   tout blocage si un contenu narratif ne se charge pas.
 - Compteur d'objets du point-and-click sans doublons, cibles tactiles d'au moins
   44 px, visuel de chapitre adapté aux écrans de 320 px.
-- Crédits visibles dans le menu : Geoffroy Streit (Hylst), assistance IA,
-  graphismes générés par IA.
+- Crédits visibles dans le menu et l'épilogue : Geoffroy Streit (Hylst),
+  assistance IA, graphismes générés par IA.
 - Réinitialisation de la progression depuis le menu, avec confirmation.
 
 ## Licence
