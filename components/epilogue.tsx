@@ -151,6 +151,7 @@ export function Epilogue({ onRestart, onMenu, stats, inventory, achievements }: 
 
           <div className="min-h-[260px]">
             <ActBody
+              key={act}
               act={act}
               content={content}
               onReady={() => setReady(true)}
