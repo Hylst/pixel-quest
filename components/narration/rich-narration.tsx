@@ -12,7 +12,7 @@ interface RichNarrationProps {
   blocks?: MarkdownBlock[]
   /** Affichage progressif automatique block par block. Default true. */
   autoReveal?: boolean
-  /** Intervalle entre chaque block en ms (si autoReveal). Default 700. */
+  /** Intervalle entre chaque block en ms (si autoReveal). Default 320. */
   revealInterval?: number
   /** Nombre de blocks visibles (override manuel). */
   visibleCount?: number
