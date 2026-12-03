@@ -16,6 +16,18 @@ export class AmbientMusicPlayer {
       // Le contexte cree au montage peut rester suspendu tant que le premier
       // geste utilisateur n'a pas eu lieu. On le relance explicitement.
       if (this.ctx?.state === "suspended") void this.ctx.resume().catch(() => {})
+      // Apres une extinction, le gain maitre est a zero : on le remonte pour
+      // que le bouton son puisse rallumer l'ambiance.
+      if (this.ctx && this.masterGain) {
+        const now = this.ctx.currentTime
+        const gain = this.masterGain.gain
+        if (typeof gain.cancelAndHoldAtTime === "function") gain.cancelAndHoldAtTime(now)
+        else {
+          gain.cancelScheduledValues(now)
+          gain.setValueAtTime(gain.value, now)
+        }
+        gain.linearRampToValueAtTime(volume, now + 0.4)
+      }
       return
     }
     try {
@@ -162,7 +174,14 @@ export class AmbientMusicPlayer {
 
   fadeOut(duration = 2) {
     if (!this.ctx || !this.masterGain) return
-    this.masterGain.gain.linearRampToValueAtTime(0, this.ctx.currentTime + duration)
+    const now = this.ctx.currentTime
+    const gain = this.masterGain.gain
+    if (typeof gain.cancelAndHoldAtTime === "function") gain.cancelAndHoldAtTime(now)
+    else {
+      gain.cancelScheduledValues(now)
+      gain.setValueAtTime(gain.value, now)
+    }
+    gain.linearRampToValueAtTime(0, now + duration)
   }
 
   stop() {

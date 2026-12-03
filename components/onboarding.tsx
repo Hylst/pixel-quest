@@ -472,7 +472,7 @@ export function Onboarding({ onComplete }: OnboardingProps) {
   const handleNext = useCallback(() => {
     if (current === SCREENS.length - 1) {
       playSound("unlock")
-      playerRef.current.fadeOut(1.5)
+      playerRef.current.fadeOut(0.5)
       setTimeout(() => {
         stopAmbientPlayer()
         onComplete()
@@ -513,7 +513,7 @@ export function Onboarding({ onComplete }: OnboardingProps) {
 
   const handleSkip = () => {
     playSound("transition")
-    playerRef.current.fadeOut(0.8)
+    playerRef.current.fadeOut(0.3)
     setTimeout(() => {
       stopAmbientPlayer()
       onComplete()
