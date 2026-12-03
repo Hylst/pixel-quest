@@ -446,16 +446,27 @@ function OnboardingScreen({
 // ---------------------------------------------------------------------------
 export function Onboarding({ onComplete }: OnboardingProps) {
   const [current, setCurrent] = useState(0)
-  const [soundOn, setSoundOn] = useState(true)
+  const [soundOn, setSoundOn] = useState(() => {
+    try {
+      const raw = localStorage.getItem("gameSettings")
+      if (!raw) return true
+      return JSON.parse(raw).soundEnabled !== false
+    } catch {
+      return true
+    }
+  })
   const playerRef = useRef(getAmbientPlayer())
 
   // Start music on mount (requires user gesture, triggered by first render after interaction)
   useEffect(() => {
-    // Attempt to start; browsers may block until interaction
-    playerRef.current.start(0.06)
+    // Attempt to start; browsers may block until interaction.
+    // Le reglage « son » existant est respecte des le montage.
+    if (soundOn) playerRef.current.start(0.06)
     return () => {
       playerRef.current.fadeOut(1.5)
     }
+    // On ne relance pas la musique a chaque bascule : le bouton son s'en charge.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   const handleNext = useCallback(() => {
@@ -485,6 +496,13 @@ export function Onboarding({ onComplete }: OnboardingProps) {
       playerRef.current.start(0.06)
     } else {
       playerRef.current.fadeOut(0.5)
+    }
+    try {
+      const raw = localStorage.getItem("gameSettings")
+      const parsed = raw ? JSON.parse(raw) : {}
+      localStorage.setItem("gameSettings", JSON.stringify({ ...parsed, soundEnabled: next }))
+    } catch {
+      // Le reglage reste local a l'onboarding si le stockage refuse.
     }
   }
 

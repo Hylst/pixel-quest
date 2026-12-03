@@ -11,7 +11,13 @@ export class AmbientMusicPlayer {
   private intervals: ReturnType<typeof setInterval>[] = []
 
   start(volume = 0.07) {
-    if (this.running || typeof window === "undefined") return
+    if (typeof window === "undefined") return
+    if (this.running) {
+      // Le contexte cree au montage peut rester suspendu tant que le premier
+      // geste utilisateur n'a pas eu lieu. On le relance explicitement.
+      if (this.ctx?.state === "suspended") void this.ctx.resume().catch(() => {})
+      return
+    }
     try {
       this.ctx = new (
         window.AudioContext ||
