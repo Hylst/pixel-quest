@@ -1,13 +1,12 @@
 "use client"
 
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useState } from "react"
 import { CinematicScene } from "@/components/cinematic/cinematic-scene"
 import { CinematicTransition, type TransitionKind } from "@/components/cinematic/cinematic-transition"
 import { RichNarration } from "@/components/narration/rich-narration"
 import { usePrologueContent } from "@/hooks/use-bookend-content"
 import { Button } from "@/components/ui/button"
 import { playSound } from "@/lib/sound-effects"
-import { ArrowRight, Sparkles } from "lucide-react"
 
 type Act =
   | "bedroom-narration"
@@ -89,39 +88,41 @@ export function Prologue({ onComplete }: PrologueProps) {
     setTransitioning(false)
   }
 
-  // Progress bar for the whole prologue
   const progress = ((actIndex + 1) / ORDER.length) * 100
+  const canContinue = blockReady && (act !== "summon-interaction" || leverPulled)
 
   return (
-    <div className="relative min-h-screen bg-black">
+    <div className="relative min-h-screen bg-[#08070c]">
       <button
         type="button"
         onClick={onComplete}
-        className="absolute top-5 right-5 z-50 rounded-lg border border-white/20 px-3 py-1.5 text-xs uppercase tracking-widest text-white/50 transition-all hover:border-white/40 hover:text-white"
+        className="absolute right-4 top-4 z-50 rounded-full border border-white/10 bg-black/20 px-3 py-1.5 text-[10px] uppercase tracking-[0.22em] text-white/35 backdrop-blur-sm transition hover:border-amber-200/30 hover:text-amber-100/80 md:right-6 md:top-6"
       >
         Passer le prologue
       </button>
+
       <CinematicScene
         image={IMAGE[act]}
         imageAlt="Prologue"
         overlay={OVERLAY[act]}
-        parallax={act !== "summon-interaction"}
+        dust={act !== "summon-interaction"}
       >
-        <div className="backdrop-blur-sm bg-black/55 rounded-2xl border border-white/10 p-6 md:p-10 shadow-2xl">
-          {/* Chapter chip */}
-          <div className="flex items-center justify-between mb-4">
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/30 text-cyan-300 text-xs tracking-widest uppercase">
-              <Sparkles className="w-3.5 h-3.5" />
-              Prologue · {actIndex + 1}/{ORDER.length}
+        <section
+          aria-label={`Prologue, acte ${actIndex + 1} sur ${ORDER.length}`}
+          className="relative flex max-h-[calc(100dvh-4rem)] w-full flex-col overflow-hidden rounded-[1.6rem] border border-amber-200/15 bg-[#0a0811]/95 text-left shadow-[0_32px_120px_-36px_rgba(0,0,0,0.95)] md:max-h-[min(86vh,760px)]"
+        >
+          <div className="flex shrink-0 items-center justify-between gap-3 border-b border-white/10 px-5 py-3.5 md:px-8">
+            <span className="border-l-2 border-amber-300/70 pl-3 font-serif text-[11px] uppercase tracking-[0.28em] text-amber-200/90">
+              Prologue <span className="text-white/30">·</span> {actIndex + 1}/{ORDER.length}
             </span>
-            <span className="text-white/50 text-xs uppercase tracking-widest">
+            <span className="truncate text-right text-[10px] uppercase tracking-[0.22em] text-white/40 md:text-xs">
               {actLabel(act)}
             </span>
           </div>
 
-          {/* Narration body */}
-          <div className="min-h-[260px]">
+          <div className="min-h-0 flex-1 overflow-y-auto px-5 py-5 md:px-8 md:py-7">
             <ActBody
+              key={act}
               act={act}
               content={content}
               onReady={() => setBlockReady(true)}
@@ -133,38 +134,43 @@ export function Prologue({ onComplete }: PrologueProps) {
             />
           </div>
 
-          {/* Continue button */}
-          <div className="mt-8 flex items-center gap-4">
-            <div className="flex-1 h-1.5 rounded-full bg-white/10 overflow-hidden">
-              <div
-                className="h-full bg-gradient-to-r from-cyan-400 via-fuchsia-400 to-amber-300 transition-all duration-500"
-                style={{ width: `${progress}%` }}
-              />
+          <div className="shrink-0 border-t border-white/10 bg-[#0a0811]/95 px-5 py-4 md:px-8">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-5">
+              <div className="min-w-0 flex-1">
+                <div className="mb-2 flex items-center justify-between text-[10px] uppercase tracking-[0.24em] text-white/35">
+                  <span>Mémoire</span>
+                  <span>{Math.round(progress)} %</span>
+                </div>
+                <div className="h-px overflow-hidden bg-white/10">
+                  <div
+                    className="h-full bg-gradient-to-r from-amber-300/90 via-rose-300/70 to-fuchsia-300/60 transition-all duration-500"
+                    style={{ width: `${progress}%` }}
+                  />
+                </div>
+              </div>
+              <Button
+                type="button"
+                onClick={() => {
+                  if (act === "summon-interaction" && !leverPulled) return
+                  advance()
+                }}
+                disabled={!canContinue}
+                className="group w-full rounded-full border border-amber-200/35 bg-amber-100/10 px-6 py-3.5 font-serif text-sm font-normal tracking-wide text-amber-100 shadow-[0_10px_40px_-18px_rgba(251,191,36,0.55)] transition hover:border-amber-200/60 hover:bg-amber-100/15 disabled:border-white/10 disabled:bg-white/5 disabled:text-white/30 disabled:shadow-none sm:w-auto"
+              >
+                <span className="flex items-center gap-3">
+                  {act === "summon-interaction"
+                    ? leverPulled
+                      ? "Se laisser absorber"
+                      : "Tirez la manette..."
+                    : actIndex === ORDER.length - 1
+                      ? "Basculer"
+                      : "Continuer"}
+                  <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">→</span>
+                </span>
+              </Button>
             </div>
-            <Button
-              type="button"
-              onClick={() => {
-                if (act === "summon-interaction" && !leverPulled) return
-                advance()
-              }}
-              disabled={
-                !blockReady || (act === "summon-interaction" && !leverPulled)
-              }
-              className="bg-gradient-to-r from-cyan-500 to-fuchsia-500 hover:from-cyan-400 hover:to-fuchsia-400 text-white font-bold px-6 py-5 disabled:opacity-30 disabled:cursor-not-allowed"
-            >
-              <span className="flex items-center gap-2">
-                {act === "summon-interaction"
-                  ? leverPulled
-                    ? "Se laisser absorber"
-                    : "Tirez la manette..."
-                  : actIndex === ORDER.length - 1
-                  ? "Basculer"
-                  : "Continuer"}
-                <ArrowRight className="w-4 h-4" />
-              </span>
-            </Button>
           </div>
-        </div>
+        </section>
       </CinematicScene>
 
       <CinematicTransition
@@ -206,65 +212,54 @@ function ActBody({
   leverPulled: boolean
   onPullLever: () => void
 }) {
-  const readyRef = useRef(false)
-  // Reset ready flag when act changes
-  useEffect(() => {
-    readyRef.current = false
-  }, [act])
+  const blocks =
+    act === "bedroom-narration"
+      ? content.bedroom.narration.blocks
+      : act === "bedroom-thoughts"
+        ? content.bedroom.thoughts.blocks
+        : act === "flashback"
+          ? content.flashback.blocks
+          : act === "summon-narration"
+            ? content.summon.narration.blocks
+            : content.summon.pull.blocks
 
-  const markReady = () => {
-    if (!readyRef.current) {
-      readyRef.current = true
-      onReady()
-    }
+  // Un fichier absent ou vide ne doit jamais bloquer le prologue.
+  useEffect(() => {
+    if (!content.loading && (!blocks || blocks.length === 0)) onReady()
+  }, [content.loading, blocks, onReady])
+
+  if (content.loading) {
+    return (
+      <div className="flex min-h-[180px] items-center justify-center">
+        <p className="font-serif text-sm italic text-white/45">La mémoire se rassemble...</p>
+      </div>
+    )
+  }
+
+  if (!blocks || blocks.length === 0) {
+    return (
+      <p className="font-serif text-sm italic text-white/50">
+        Le texte de cette scène est momentanément indisponible. Vous pouvez continuer.
+      </p>
+    )
   }
 
   if (act === "bedroom-narration") {
-    return (
-      <RichNarration
-        blocks={content.bedroom.narration.blocks ?? []}
-        accentColor="amber"
-        onComplete={markReady}
-      />
-    )
+    return <RichNarration blocks={blocks} accentColor="amber" onComplete={onReady} />
   }
   if (act === "bedroom-thoughts") {
-    return (
-      <RichNarration
-        blocks={content.bedroom.thoughts.blocks ?? []}
-        accentColor="purple"
-        italic
-        onComplete={markReady}
-      />
-    )
+    return <RichNarration blocks={blocks} accentColor="purple" italic onComplete={onReady} />
   }
   if (act === "flashback") {
-    return (
-      <RichNarration
-        blocks={content.flashback.blocks ?? []}
-        accentColor="amber"
-        italic
-        onComplete={markReady}
-      />
-    )
+    return <RichNarration blocks={blocks} accentColor="amber" italic onComplete={onReady} />
   }
   if (act === "summon-narration") {
-    return (
-      <RichNarration
-        blocks={content.summon.narration.blocks ?? []}
-        accentColor="fuchsia"
-        onComplete={markReady}
-      />
-    )
+    return <RichNarration blocks={blocks} accentColor="fuchsia" onComplete={onReady} />
   }
-  // summon-interaction
+
   return (
     <div className="space-y-6">
-      <RichNarration
-        blocks={content.summon.pull.blocks ?? []}
-        accentColor="fuchsia"
-        onComplete={markReady}
-      />
+      <RichNarration blocks={blocks} accentColor="fuchsia" onComplete={onReady} />
       <div className="flex justify-center pt-2">
         <button
           type="button"
@@ -275,16 +270,12 @@ function ActBody({
         >
           <span
             className={`absolute inset-0 rounded-full blur-2xl transition-all duration-500 ${
-              leverPulled
-                ? "bg-fuchsia-400/70 scale-150"
-                : "bg-cyan-400/40 scale-100 group-hover:scale-125"
+              leverPulled ? "bg-fuchsia-400/70 scale-150" : "bg-cyan-400/40 scale-100 group-hover:scale-125"
             }`}
           />
           <span
-            className={`relative flex items-center justify-center w-28 h-28 rounded-full border-4 ${
-              leverPulled ? "border-fuchsia-300" : "border-cyan-300"
-            } bg-black/70 font-mono text-xs tracking-widest uppercase text-white transition-transform duration-300 ${
-              leverPulled ? "rotate-45 scale-110" : "group-hover:scale-105"
+            className={`relative flex h-28 w-28 items-center justify-center rounded-full border-4 bg-black/70 font-mono text-xs uppercase tracking-widest text-white transition-transform duration-300 ${
+              leverPulled ? "rotate-45 scale-110 border-fuchsia-300" : "border-cyan-300 group-hover:scale-105"
             }`}
           >
             {leverPulled ? "PULLED" : "PULL"}

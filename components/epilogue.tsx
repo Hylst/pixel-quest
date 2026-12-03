@@ -135,7 +135,6 @@ export function Epilogue({ onRestart, onMenu, stats, inventory, achievements }: 
         image={IMAGE[act]}
         imageAlt="Épilogue"
         overlay={OVERLAY[act]}
-        parallax={act !== "credits"}
       >
         <div className="backdrop-blur-sm bg-black/60 rounded-2xl border border-white/10 p-6 md:p-10 shadow-2xl">
           {/* Chip */}

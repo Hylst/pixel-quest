@@ -1,6 +1,6 @@
 "use client"
 
-import { useEffect, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 
 export type TransitionKind = "fade" | "dissolve" | "pixelate" | "iris" | "flash"
 
@@ -28,6 +28,13 @@ export function CinematicTransition({
   onEnd,
 }: CinematicTransitionProps) {
   const [phase, setPhase] = useState<"idle" | "in" | "mid" | "out">("idle")
+  const onMidRef = useRef(onMid)
+  const onEndRef = useRef(onEnd)
+
+  useEffect(() => {
+    onMidRef.current = onMid
+    onEndRef.current = onEnd
+  }, [onMid, onEnd])
 
   useEffect(() => {
     if (!show) {
@@ -37,21 +44,21 @@ export function CinematicTransition({
     setPhase("in")
     const t1 = setTimeout(() => {
       setPhase("mid")
-      onMid?.()
+      onMidRef.current?.()
     }, duration)
     const t2 = setTimeout(() => {
       setPhase("out")
     }, duration + 120)
     const t3 = setTimeout(() => {
       setPhase("idle")
-      onEnd?.()
+      onEndRef.current?.()
     }, duration * 2 + 120)
     return () => {
       clearTimeout(t1)
       clearTimeout(t2)
       clearTimeout(t3)
     }
-  }, [show, duration, onMid, onEnd])
+  }, [show, duration])
 
   if (phase === "idle") return null
 

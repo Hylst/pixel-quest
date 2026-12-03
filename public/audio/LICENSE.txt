@@ -1,0 +1,9 @@
+Audio: Pixel Quest, prologue
+Generated locally with Stable Audio 3 (sa3.cpp, GGUF).
+License: Stability AI Community License, commercial use allowed under 1M USD annual revenue.
+https://stability.ai/community-license
+
+Fichiers:
+- prologue-ambient.mp3 : boucle d'ambiance pluie et chambre, 28 s
+- prologue-tension.mp3 : nappe de tension, 12 s
+Prompts et graines dans docs/audio-provenance/.

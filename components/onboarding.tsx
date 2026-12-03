@@ -452,7 +452,7 @@ export function Onboarding({ onComplete }: OnboardingProps) {
   // Start music on mount (requires user gesture, triggered by first render after interaction)
   useEffect(() => {
     // Attempt to start; browsers may block until interaction
-    playerRef.current.start(0.15)
+    playerRef.current.start(0.06)
     return () => {
       playerRef.current.fadeOut(1.5)
     }
@@ -482,7 +482,7 @@ export function Onboarding({ onComplete }: OnboardingProps) {
     const next = !soundOn
     setSoundOn(next)
     if (next) {
-      playerRef.current.start(0.15)
+      playerRef.current.start(0.06)
     } else {
       playerRef.current.fadeOut(0.5)
     }
@@ -490,7 +490,7 @@ export function Onboarding({ onComplete }: OnboardingProps) {
 
   // Also start on first user interaction (needed on mobile / strict browsers)
   const handleFirstInteraction = useCallback(() => {
-    if (soundOn) playerRef.current.start(0.15)
+    if (soundOn) playerRef.current.start(0.06)
   }, [soundOn])
 
   const handleSkip = () => {

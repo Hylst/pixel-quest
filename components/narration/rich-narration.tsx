@@ -62,7 +62,7 @@ export function RichNarration({
   source,
   blocks: blocksProp,
   autoReveal = true,
-  revealInterval = 700,
+  revealInterval = 320,
   visibleCount,
   onComplete,
   accentColor = "cyan",
@@ -169,16 +169,25 @@ export function RichNarration({
       })}
 
       {autoReveal && revealed < total && (
-        <div className="flex items-center gap-1 mt-2" aria-hidden="true">
-          <span className={`w-2 h-2 rounded-full ${accent.heading.replace("text-", "bg-")} animate-pulse`} />
-          <span
-            className={`w-2 h-2 rounded-full ${accent.heading.replace("text-", "bg-")} animate-pulse`}
-            style={{ animationDelay: "200ms" }}
-          />
-          <span
-            className={`w-2 h-2 rounded-full ${accent.heading.replace("text-", "bg-")} animate-pulse`}
-            style={{ animationDelay: "400ms" }}
-          />
+        <div className="mt-2 flex items-center justify-between gap-4">
+          <div className="flex items-center gap-1" aria-hidden="true">
+            <span className={`h-1.5 w-1.5 rounded-full ${accent.heading.replace("text-", "bg-")} animate-pulse`} />
+            <span
+              className={`h-1.5 w-1.5 rounded-full ${accent.heading.replace("text-", "bg-")} animate-pulse`}
+              style={{ animationDelay: "200ms" }}
+            />
+            <span
+              className={`h-1.5 w-1.5 rounded-full ${accent.heading.replace("text-", "bg-")} animate-pulse`}
+              style={{ animationDelay: "400ms" }}
+            />
+          </div>
+          <button
+            type="button"
+            onClick={() => setRevealed(total)}
+            className="rounded-full border border-white/10 px-3 py-1 text-[10px] uppercase tracking-[0.18em] text-white/45 transition hover:border-amber-200/30 hover:text-amber-100/80"
+          >
+            Tout afficher
+          </button>
         </div>
       )}
 

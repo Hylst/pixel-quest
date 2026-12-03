@@ -10,7 +10,7 @@ export class AmbientMusicPlayer {
   private running = false
   private intervals: ReturnType<typeof setInterval>[] = []
 
-  start(volume = 0.18) {
+  start(volume = 0.07) {
     if (this.running || typeof window === "undefined") return
     try {
       this.ctx = new (
@@ -43,7 +43,7 @@ export class AmbientMusicPlayer {
 
       osc.type = "sine"
       osc.frequency.value = freq
-      gain.gain.value = 0.12 / (i + 1)
+      gain.gain.value = 0.08 / (i + 1)
 
       lfo.frequency.value = 0.08 + i * 0.03
       lfoGain.gain.value = freq * 0.004
@@ -73,7 +73,7 @@ export class AmbientMusicPlayer {
       filter.type = "lowpass"
       filter.frequency.value = 600
       filter.Q.value = 1.4
-      gain.gain.value = 0.04
+      gain.gain.value = 0.022
 
       // Slow vibrato
       const vib = this.ctx!.createOscillator()
@@ -104,20 +104,25 @@ export class AmbientMusicPlayer {
       const freq = scale[step % scale.length]
       const osc = this.ctx.createOscillator()
       const gain = this.ctx.createGain()
+      const filter = this.ctx.createBiquadFilter()
 
-      osc.type = "square"
+      // Triangle + filtre : un carillon doux au lieu du carré électrique.
+      osc.type = "triangle"
       osc.frequency.value = freq
-      gain.gain.setValueAtTime(0.02, this.ctx.currentTime)
-      gain.gain.exponentialRampToValueAtTime(0.001, this.ctx.currentTime + 0.4)
+      filter.type = "lowpass"
+      filter.frequency.value = 1400
+      gain.gain.setValueAtTime(0.01, this.ctx.currentTime)
+      gain.gain.exponentialRampToValueAtTime(0.001, this.ctx.currentTime + 0.45)
 
-      osc.connect(gain)
+      osc.connect(filter)
+      filter.connect(gain)
       gain.connect(this.masterGain)
       osc.start(this.ctx.currentTime)
       osc.stop(this.ctx.currentTime + 0.45)
       step++
     }
 
-    const id = setInterval(play, 480)
+    const id = setInterval(play, 900)
     this.intervals.push(id)
   }
 
@@ -134,7 +139,7 @@ export class AmbientMusicPlayer {
       osc.frequency.value = 65.4
       filter.type = "lowpass"
       filter.frequency.value = 120
-      gain.gain.setValueAtTime(0.18, this.ctx.currentTime)
+      gain.gain.setValueAtTime(0.07, this.ctx.currentTime)
       gain.gain.exponentialRampToValueAtTime(0.001, this.ctx.currentTime + 1.8)
 
       osc.connect(filter)
@@ -144,7 +149,7 @@ export class AmbientMusicPlayer {
       osc.stop(this.ctx.currentTime + 1.9)
     }
 
-    const id = setInterval(play, 3840)
+    const id = setInterval(play, 5120)
     this.intervals.push(id)
     play()
   }
